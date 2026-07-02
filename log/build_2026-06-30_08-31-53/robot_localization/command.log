@@ -1,0 +1,4 @@
+Invoking command in '/ws/build/robot_localization': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake /ws/src/myagv_ros2/robot_localization -DCMAKE_INSTALL_PREFIX=/ws/install/robot_localization
+Invoked command in '/ws/build/robot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake /ws/src/myagv_ros2/robot_localization -DCMAKE_INSTALL_PREFIX=/ws/install/robot_localization
+Invoking command in '/ws/build/robot_localization': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /ws/build/robot_localization -- -j4 -l4
+Invoked command in '/ws/build/robot_localization' returned '-2': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /ws/build/robot_localization -- -j4 -l4

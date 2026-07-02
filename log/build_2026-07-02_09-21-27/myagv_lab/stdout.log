@@ -1,0 +1,34 @@
+running egg_info
+writing ../../build/myagv_lab/myagv_lab.egg-info/PKG-INFO
+writing dependency_links to ../../build/myagv_lab/myagv_lab.egg-info/dependency_links.txt
+writing entry points to ../../build/myagv_lab/myagv_lab.egg-info/entry_points.txt
+writing requirements to ../../build/myagv_lab/myagv_lab.egg-info/requires.txt
+writing top-level names to ../../build/myagv_lab/myagv_lab.egg-info/top_level.txt
+reading manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'
+writing manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying resource/myagv_lab -> /ws/install/myagv_lab/share/ament_index/resource_index/packages
+copying package.xml -> /ws/install/myagv_lab/share/myagv_lab
+creating /ws/install/myagv_lab/share/myagv_lab/config
+copying config/nav2_params.yaml -> /ws/install/myagv_lab/share/myagv_lab/config
+copying config/slam_params.yaml -> /ws/install/myagv_lab/share/myagv_lab/config
+creating /ws/install/myagv_lab/share/myagv_lab/launch
+copying launch/slam_launch.py -> /ws/install/myagv_lab/share/myagv_lab/launch
+copying launch/nav2_launch.py -> /ws/install/myagv_lab/share/myagv_lab/launch
+copying launch/full_demo_launch.py -> /ws/install/myagv_lab/share/myagv_lab/launch
+creating /ws/install/myagv_lab/share/myagv_lab/maps
+copying maps/lab_map.png -> /ws/install/myagv_lab/share/myagv_lab/maps
+copying maps/lab_map.pgm -> /ws/install/myagv_lab/share/myagv_lab/maps
+copying maps/lab_map.yaml -> /ws/install/myagv_lab/share/myagv_lab/maps
+running install_egg_info
+Copying ../../build/myagv_lab/myagv_lab.egg-info to /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab-1.0.0-py3.8.egg-info
+running install_scripts
+Installing cobot_interface script to /ws/install/myagv_lab/bin
+Installing mission_manager script to /ws/install/myagv_lab/bin
+Installing nav_node script to /ws/install/myagv_lab/bin
+Installing slam_node script to /ws/install/myagv_lab/bin
+writing list of installed files to '/ws/build/myagv_lab/install.log'

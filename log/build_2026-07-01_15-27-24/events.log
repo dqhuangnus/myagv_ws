@@ -1,0 +1,188 @@
+[0.000000] (-) TimerEvent: {}
+[0.006873] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.007107] (-) JobUnselected: {'identifier': 'cv_bridge'}
+[0.007211] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.007300] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.007386] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.007470] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.007552] (-) JobUnselected: {'identifier': 'gazebo_dev'}
+[0.007639] (-) JobUnselected: {'identifier': 'gazebo_msgs'}
+[0.007724] (-) JobUnselected: {'identifier': 'gazebo_plugins'}
+[0.008684] (-) JobUnselected: {'identifier': 'gazebo_ros'}
+[0.008841] (-) JobUnselected: {'identifier': 'gazebo_ros_pkgs'}
+[0.008934] (-) JobUnselected: {'identifier': 'image_geometry'}
+[0.009021] (-) JobUnselected: {'identifier': 'myagv_description'}
+[0.009105] (-) JobUnselected: {'identifier': 'myagv_navigation2'}
+[0.009576] (-) JobUnselected: {'identifier': 'myagv_odometry'}
+[0.009751] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.009843] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.009931] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.010015] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.010121] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.010206] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.010288] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.010372] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.010456] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.010539] (-) JobUnselected: {'identifier': 'nav2_gazebo_spawner'}
+[0.010781] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.010886] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.011020] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.011112] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.011196] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.011278] (-) JobUnselected: {'identifier': 'nav2_recoveries'}
+[0.011362] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.011448] (-) JobUnselected: {'identifier': 'nav2_rotation_shim_controller'}
+[0.011533] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.011616] (-) JobUnselected: {'identifier': 'nav2_simple_commander'}
+[0.011698] (-) JobUnselected: {'identifier': 'nav2_smac_planner'}
+[0.011779] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.011861] (-) JobUnselected: {'identifier': 'nav2_theta_star_planner'}
+[0.011943] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.012170] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.012762] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.012886] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.012972] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.013208] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.013312] (-) JobUnselected: {'identifier': 'opencv_tests'}
+[0.013397] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.013481] (-) JobUnselected: {'identifier': 'robot_localization'}
+[0.013674] (-) JobUnselected: {'identifier': 'slam_gmapping'}
+[0.013778] (-) JobUnselected: {'identifier': 'teleop_twist_keyboard'}
+[0.013859] (-) JobUnselected: {'identifier': 'vision_opencv'}
+[0.013940] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.014025] (-) JobUnselected: {'identifier': 'ydlidar_sdk'}
+[0.014118] (myagv_lab) JobQueued: {'identifier': 'myagv_lab', 'dependencies': OrderedDict([('cv_bridge', '/ws/install/cv_bridge'), ('nav2_common', '/ws/install/nav2_common'), ('nav_2d_msgs', '/ws/install/nav_2d_msgs'), ('dwb_msgs', '/ws/install/dwb_msgs'), ('nav2_msgs', '/ws/install/nav2_msgs'), ('nav2_voxel_grid', '/ws/install/nav2_voxel_grid'), ('nav2_util', '/ws/install/nav2_util'), ('nav2_amcl', '/ws/install/nav2_amcl'), ('nav2_behavior_tree', '/ws/install/nav2_behavior_tree'), ('nav2_lifecycle_manager', '/ws/install/nav2_lifecycle_manager'), ('nav2_map_server', '/ws/install/nav2_map_server'), ('nav_2d_utils', '/ws/install/nav_2d_utils'), ('nav2_costmap_2d', '/ws/install/nav2_costmap_2d'), ('nav2_rviz_plugins', '/ws/install/nav2_rviz_plugins'), ('costmap_queue', '/ws/install/costmap_queue'), ('nav2_core', '/ws/install/nav2_core'), ('dwb_core', '/ws/install/dwb_core'), ('nav2_bt_navigator', '/ws/install/nav2_bt_navigator'), ('nav2_controller', '/ws/install/nav2_controller'), ('nav2_navfn_planner', '/ws/install/nav2_navfn_planner'), ('nav2_planner', '/ws/install/nav2_planner'), ('nav2_recoveries', '/ws/install/nav2_recoveries'), ('nav2_regulated_pure_pursuit_controller', '/ws/install/nav2_regulated_pure_pursuit_controller'), ('nav2_smac_planner', '/ws/install/nav2_smac_planner'), ('nav2_theta_star_planner', '/ws/install/nav2_theta_star_planner'), ('nav2_waypoint_follower', '/ws/install/nav2_waypoint_follower'), ('dwb_critics', '/ws/install/dwb_critics'), ('dwb_plugins', '/ws/install/dwb_plugins'), ('nav2_rotation_shim_controller', '/ws/install/nav2_rotation_shim_controller'), ('nav2_dwb_controller', '/ws/install/nav2_dwb_controller'), ('navigation2', '/ws/install/navigation2'), ('nav2_bringup', '/ws/install/nav2_bringup')])}
+[0.014430] (myagv_lab) JobStarted: {'identifier': 'myagv_lab'}
+[0.093232] (-) TimerEvent: {}
+[0.201488] (-) TimerEvent: {}
+[0.304577] (-) TimerEvent: {}
+[0.406537] (-) TimerEvent: {}
+[0.509077] (-) TimerEvent: {}
+[0.611704] (-) TimerEvent: {}
+[0.713397] (-) TimerEvent: {}
+[0.815141] (-) TimerEvent: {}
+[0.916055] (-) TimerEvent: {}
+[1.017305] (-) TimerEvent: {}
+[1.118018] (-) TimerEvent: {}
+[1.218751] (-) TimerEvent: {}
+[1.320993] (-) TimerEvent: {}
+[1.422074] (-) TimerEvent: {}
+[1.523548] (-) TimerEvent: {}
+[1.625075] (-) TimerEvent: {}
+[1.727078] (-) TimerEvent: {}
+[1.828336] (-) TimerEvent: {}
+[1.931058] (-) TimerEvent: {}
+[2.033021] (-) TimerEvent: {}
+[2.133929] (-) TimerEvent: {}
+[2.234935] (-) TimerEvent: {}
+[2.337031] (-) TimerEvent: {}
+[2.438221] (-) TimerEvent: {}
+[2.538852] (-) TimerEvent: {}
+[2.639946] (-) TimerEvent: {}
+[2.765105] (-) TimerEvent: {}
+[2.865979] (-) TimerEvent: {}
+[2.966709] (-) TimerEvent: {}
+[3.067466] (-) TimerEvent: {}
+[3.168431] (-) TimerEvent: {}
+[3.269156] (-) TimerEvent: {}
+[3.370097] (-) TimerEvent: {}
+[3.471449] (-) TimerEvent: {}
+[3.522500] (myagv_lab) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'egg_info', '--egg-base', '../../build/myagv_lab', 'build', '--build-base', '/ws/build/myagv_lab/build', 'install', '--record', '/ws/build/myagv_lab/install.log', '--single-version-externally-managed'], 'cwd': '/ws/src/myAGV_lab_project', 'env': {'HOSTNAME': 'ubuntu', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/ws/install/openslam_gmapping/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/aarch64-linux-gnu:/opt/ros/galactic/lib', 'HOME': '/root', 'OLDPWD': '/ws', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/ws/install', 'ROS_DISTRO': 'galactic', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/galactic/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '2', 'AMENT_PREFIX_PATH': '/ws/install/ydlidar_ros2_driver:/ws/install/teleop_twist_keyboard:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/opt/ros/galactic', 'PWD': '/ws/build/myagv_lab', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/ws/build/myagv_lab/prefix_override:/ws/install/myagv_lab/lib/python3.8/site-packages:/ws/install/teleop_twist_keyboard/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description'}, 'shell': False}
+[3.571514] (-) TimerEvent: {}
+[3.673286] (-) TimerEvent: {}
+[3.774257] (-) TimerEvent: {}
+[3.875619] (-) TimerEvent: {}
+[3.976669] (-) TimerEvent: {}
+[4.078228] (-) TimerEvent: {}
+[4.179335] (-) TimerEvent: {}
+[4.280504] (-) TimerEvent: {}
+[4.381244] (-) TimerEvent: {}
+[4.482049] (-) TimerEvent: {}
+[4.582739] (-) TimerEvent: {}
+[4.646429] (myagv_lab) StdoutLine: {'line': b'running egg_info\n'}
+[4.649681] (myagv_lab) StdoutLine: {'line': b'creating ../../build/myagv_lab/myagv_lab.egg-info\n'}
+[4.651263] (myagv_lab) StdoutLine: {'line': b'writing ../../build/myagv_lab/myagv_lab.egg-info/PKG-INFO\n'}
+[4.653186] (myagv_lab) StdoutLine: {'line': b'writing dependency_links to ../../build/myagv_lab/myagv_lab.egg-info/dependency_links.txt\n'}
+[4.654535] (myagv_lab) StdoutLine: {'line': b'writing entry points to ../../build/myagv_lab/myagv_lab.egg-info/entry_points.txt\n'}
+[4.655785] (myagv_lab) StdoutLine: {'line': b'writing requirements to ../../build/myagv_lab/myagv_lab.egg-info/requires.txt\n'}
+[4.656717] (myagv_lab) StdoutLine: {'line': b'writing top-level names to ../../build/myagv_lab/myagv_lab.egg-info/top_level.txt\n'}
+[4.668683] (myagv_lab) StdoutLine: {'line': b"writing manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'\n"}
+[4.682912] (-) TimerEvent: {}
+[4.783582] (-) TimerEvent: {}
+[4.825178] (myagv_lab) StdoutLine: {'line': b"reading manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'\n"}
+[4.829206] (myagv_lab) StdoutLine: {'line': b"writing manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'\n"}
+[4.830958] (myagv_lab) StdoutLine: {'line': b'running build\n'}
+[4.831778] (myagv_lab) StdoutLine: {'line': b'running build_py\n'}
+[4.833166] (myagv_lab) StdoutLine: {'line': b'creating /ws/build/myagv_lab/build\n'}
+[4.834285] (myagv_lab) StdoutLine: {'line': b'creating /ws/build/myagv_lab/build/lib\n'}
+[4.835074] (myagv_lab) StdoutLine: {'line': b'creating /ws/build/myagv_lab/build/lib/myagv_lab\n'}
+[4.836057] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab\n'}
+[4.838261] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/sim_layer.py -> /ws/build/myagv_lab/build/lib/myagv_lab\n'}
+[4.841749] (myagv_lab) StdoutLine: {'line': b'creating /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery\n'}
+[4.843158] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/mission_viz.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery\n'}
+[4.845963] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/mission_manager.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery\n'}
+[4.848121] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/cobot_interface.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery\n'}
+[4.851500] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery\n'}
+[4.852104] (myagv_lab) StdoutLine: {'line': b'creating /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav\n'}
+[4.853157] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase2_nav/nav_node.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav\n'}
+[4.855605] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase2_nav/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav\n'}
+[4.856820] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase2_nav/nav_viz.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav\n'}
+[4.861167] (myagv_lab) StdoutLine: {'line': b'creating /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam\n'}
+[4.862355] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase1_slam/slam_node.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam\n'}
+[4.865204] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase1_slam/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam\n'}
+[4.867102] (myagv_lab) StdoutLine: {'line': b'creating /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.868097] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/pddl_planner/domain.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.870019] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/pddl_planner/pddl_solver.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.872039] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/pddl_planner/llm_translator.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.874523] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/pddl_planner/primitive_executor.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.876189] (myagv_lab) StdoutLine: {'line': b'copying myagv_lab/phase3_delivery/pddl_planner/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.879050] (myagv_lab) StdoutLine: {'line': b'running install\n'}
+[4.882876] (myagv_lab) StdoutLine: {'line': b'running install_lib\n'}
+[4.883700] (-) TimerEvent: {}
+[4.889795] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab\n'}
+[4.891000] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery\n'}
+[4.892159] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/mission_viz.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery\n'}
+[4.893775] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/mission_manager.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery\n'}
+[4.895126] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/cobot_interface.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery\n'}
+[4.897197] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery\n'}
+[4.898191] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.898902] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/domain.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.899859] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/pddl_solver.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.902215] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/llm_translator.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.903198] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/primitive_executor.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.904165] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner\n'}
+[4.905018] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav\n'}
+[4.905899] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav/nav_node.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav\n'}
+[4.908611] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav\n'}
+[4.909689] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav/nav_viz.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav\n'}
+[4.910873] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam\n'}
+[4.911500] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam/slam_node.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam\n'}
+[4.912822] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam\n'}
+[4.913794] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab\n'}
+[4.914600] (myagv_lab) StdoutLine: {'line': b'copying /ws/build/myagv_lab/build/lib/myagv_lab/sim_layer.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab\n'}
+[4.917444] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/mission_viz.py to mission_viz.cpython-38.pyc\n'}
+[4.938380] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/mission_manager.py to mission_manager.cpython-38.pyc\n'}
+[4.943720] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/cobot_interface.py to cobot_interface.cpython-38.pyc\n'}
+[4.946684] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/__init__.py to __init__.cpython-38.pyc\n'}
+[4.947746] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/domain.py to domain.cpython-38.pyc\n'}
+[4.949366] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/pddl_solver.py to pddl_solver.cpython-38.pyc\n'}
+[4.954454] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/llm_translator.py to llm_translator.cpython-38.pyc\n'}
+[4.957956] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/primitive_executor.py to primitive_executor.cpython-38.pyc\n'}
+[4.968416] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/__init__.py to __init__.cpython-38.pyc\n'}
+[4.969496] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav/nav_node.py to nav_node.cpython-38.pyc\n'}
+[4.977847] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav/__init__.py to __init__.cpython-38.pyc\n'}
+[4.979109] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav/nav_viz.py to nav_viz.cpython-38.pyc\n'}
+[4.983964] (-) TimerEvent: {}
+[4.989135] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam/slam_node.py to slam_node.cpython-38.pyc\n'}
+[4.999690] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam/__init__.py to __init__.cpython-38.pyc\n'}
+[5.002985] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/__init__.py to __init__.cpython-38.pyc\n'}
+[5.004177] (myagv_lab) StdoutLine: {'line': b'byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/sim_layer.py to sim_layer.cpython-38.pyc\n'}
+[5.013373] (myagv_lab) StdoutLine: {'line': b'running install_data\n'}
+[5.015345] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/share/ament_index\n'}
+[5.016240] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/share/ament_index/resource_index\n'}
+[5.016955] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/share/ament_index/resource_index/packages\n'}
+[5.018178] (myagv_lab) StderrLine: {'line': b"error: can't copy 'resource/myagv_lab': doesn't exist or not a regular file\n"}
+[5.084225] (-) TimerEvent: {}
+[5.117010] (myagv_lab) CommandEnded: {'returncode': 1}
+[5.118516] (myagv_lab) JobEnded: {'identifier': 'myagv_lab', 'rc': 1}
+[5.128743] (-) EventReactorShutdown: {}

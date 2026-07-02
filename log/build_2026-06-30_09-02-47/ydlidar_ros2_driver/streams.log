@@ -1,0 +1,381 @@
+[0.034s] Invoking command in '/ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake /ws/src/myagv_ros2/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/ws/install/ydlidar_ros2_driver
+[0.959s] -- The C compiler identification is GNU 9.4.0
+[1.678s] -- The CXX compiler identification is GNU 9.4.0
+[1.705s] -- Check for working C compiler: /usr/bin/cc
+[2.055s] -- Check for working C compiler: /usr/bin/cc -- works
+[2.061s] -- Detecting C compiler ABI info
+[2.398s] -- Detecting C compiler ABI info - done
+[2.439s] -- Detecting C compile features
+[2.443s] -- Detecting C compile features - done
+[2.454s] -- Check for working CXX compiler: /usr/bin/c++
+[2.772s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[2.777s] -- Detecting CXX compiler ABI info
+[3.097s] -- Detecting CXX compiler ABI info - done
+[3.140s] -- Detecting CXX compile features
+[3.142s] -- Detecting CXX compile features - done
+[3.168s] -- Found ament_cmake: 1.1.6 (/opt/ros/galactic/share/ament_cmake/cmake)
+[3.250s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[3.251s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.646s] -- Found rclcpp: 9.2.2 (/opt/ros/galactic/share/rclcpp/cmake)
+[3.943s] -- Using single rosidl_typesupport_c: rosidl_typesupport_introspection_c
+[3.985s] -- Found rosidl_adapter: 2.2.3 (/opt/ros/galactic/share/rosidl_adapter/cmake)
+[4.092s] -- Using single rosidl_typesupport_cpp: rosidl_typesupport_introspection_cpp
+[4.483s] -- Found rmw_implementation_cmake: 3.3.1 (/opt/ros/galactic/share/rmw_implementation_cmake/cmake)
+[4.500s] -- Found rmw_cyclonedds_cpp: 0.22.6 (/opt/ros/galactic/share/rmw_cyclonedds_cpp/cmake)
+[4.593s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[4.599s] -- Looking for pthread.h
+[4.957s] -- Looking for pthread.h - found
+[4.960s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.320s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[5.322s] -- Looking for pthread_create in pthreads
+[5.571s] -- Looking for pthread_create in pthreads - not found
+[5.572s] -- Looking for pthread_create in pthread
+[5.860s] -- Looking for pthread_create in pthread - found
+[5.864s] -- Found Threads: TRUE  
+[6.554s] -- Found sensor_msgs: 2.2.4 (/opt/ros/galactic/share/sensor_msgs/cmake)
+[7.061s] -- Found visualization_msgs: 2.2.4 (/opt/ros/galactic/share/visualization_msgs/cmake)
+[7.368s] -- Found std_srvs: 2.2.4 (/opt/ros/galactic/share/std_srvs/cmake)
+[7.446s] -- Found ament_lint_auto: 0.10.7 (/opt/ros/galactic/share/ament_lint_auto/cmake)
+[7.789s] -- Added test 'copyright' to check source files copyright and LICENSE
+[7.801s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[7.803s] -- Configured cppcheck include dirs: /ws/src/myagv_ros2/ydlidar_ros2_driver/src
+[7.803s] -- Configured cppcheck exclude dirs and/or files: 
+[7.811s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[7.812s] -- Configured cpplint exclude dirs and/or files: 
+[7.815s] -- Added test 'flake8' to check Python code syntax and style conventions
+[7.818s] -- Added test 'lint_cmake' to check CMake code style
+[7.822s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[7.829s] -- Added test 'uncrustify' to check C / C++ code style
+[7.829s] -- Configured uncrustify additional arguments: 
+[7.832s] -- Added test 'xmllint' to check XML markup files
+[7.846s] -- Configuring done
+[7.922s] -- Generating done
+[7.929s] -- Build files have been written to: /ws/build/ydlidar_ros2_driver
+[7.974s] Invoked command in '/ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake /ws/src/myagv_ros2/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/ws/install/ydlidar_ros2_driver
+[7.977s] Invoking command in '/ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /ws/build/ydlidar_ros2_driver -- -j4 -l4
+[8.171s] [35m[1mScanning dependencies of target ydlidar_ros2_driver_node[0m
+[8.181s] [35m[1mScanning dependencies of target ydlidar_ros2_driver_client[0m
+[8.699s] [ 25%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_node.dir/src/ydlidar_ros2_driver_node.cpp.o[0m
+[8.704s] [ 50%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_client.dir/src/ydlidar_ros2_driver_client.cpp.o[0m
+[19.352s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[19.353s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:44:33:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.354s]    44 |   node->declare_parameter("port"[01;35m[K)[m[K;
+[19.354s]       |                                 [01;35m[K^[m[K
+[19.354s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.355s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.355s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.356s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.356s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.357s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.357s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.359s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:51:41:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.359s]    51 |   node->declare_parameter("ignore_array"[01;35m[K)[m[K;
+[19.360s]       |                                         [01;35m[K^[m[K
+[19.361s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.361s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.362s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.363s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.368s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.369s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.370s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.371s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:56:37:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.373s]    56 |   node->declare_parameter("frame_id"[01;35m[K)[m[K;
+[19.373s]       |                                     [01;35m[K^[m[K
+[19.381s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.382s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.382s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.383s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.383s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.384s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.385s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.385s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:62:37:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.386s]    62 |   node->declare_parameter("baudrate"[01;35m[K)[m[K;
+[19.386s]       |                                     [01;35m[K^[m[K
+[19.386s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.387s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.387s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.388s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.388s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.388s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.389s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.389s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:67:39:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.390s]    67 |   node->declare_parameter("lidar_type"[01;35m[K)[m[K;
+[19.390s]       |                                       [01;35m[K^[m[K
+[19.391s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.391s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.391s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.392s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.392s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.393s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.393s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.393s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:72:40:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.394s]    72 |   node->declare_parameter("device_type"[01;35m[K)[m[K;
+[19.394s]       |                                        [01;35m[K^[m[K
+[19.395s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.407s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.408s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.408s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.409s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.409s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.410s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.410s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:77:40:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.411s]    77 |   node->declare_parameter("sample_rate"[01;35m[K)[m[K;
+[19.411s]       |                                        [01;35m[K^[m[K
+[19.411s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.412s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.412s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.413s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.413s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.413s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.414s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.414s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:82:49:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.415s]    82 |   node->declare_parameter("abnormal_check_count"[01;35m[K)[m[K;
+[19.415s]       |                                                 [01;35m[K^[m[K
+[19.415s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.416s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.416s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.417s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.417s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.418s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.418s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.418s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:88:42:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.419s]    88 |   node->declare_parameter("intensity_bit"[01;35m[K)[m[K;
+[19.432s]       |                                          [01;35m[K^[m[K
+[19.433s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.434s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.434s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.435s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.435s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.435s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.436s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.436s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:95:45:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.437s]    95 |   node->declare_parameter("fixed_resolution"[01;35m[K)[m[K;
+[19.437s]       |                                             [01;35m[K^[m[K
+[19.437s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.438s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.438s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.439s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.439s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.440s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.440s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.440s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:100:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.441s]   100 |   node->declare_parameter("reversion"[01;35m[K)[m[K;
+[19.441s]       |                                      [01;35m[K^[m[K
+[19.442s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.442s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.442s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.443s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.457s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.458s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.458s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.459s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:105:37:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.459s]   105 |   node->declare_parameter("inverted"[01;35m[K)[m[K;
+[19.460s]       |                                     [01;35m[K^[m[K
+[19.460s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.460s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.461s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.461s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.462s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.462s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.462s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.463s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:109:43:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.463s]   109 |   node->declare_parameter("auto_reconnect"[01;35m[K)[m[K;
+[19.464s]       |                                           [01;35m[K^[m[K
+[19.464s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.465s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.465s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.465s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.466s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.466s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.467s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.478s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:114:44:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.479s]   114 |   node->declare_parameter("isSingleChannel"[01;35m[K)[m[K;
+[19.479s]       |                                            [01;35m[K^[m[K
+[19.480s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.480s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.480s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.481s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.481s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.482s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.482s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.483s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:119:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.483s]   119 |   node->declare_parameter("intensity"[01;35m[K)[m[K;
+[19.483s]       |                                      [01;35m[K^[m[K
+[19.484s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.484s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.485s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.485s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.485s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.486s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.486s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.487s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:124:46:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.503s]   124 |   node->declare_parameter("support_motor_dtr"[01;35m[K)[m[K;
+[19.504s]       |                                              [01;35m[K^[m[K
+[19.504s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.505s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.505s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.506s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.506s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.507s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.507s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.507s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:131:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.508s]   131 |   node->declare_parameter("angle_max"[01;35m[K)[m[K;
+[19.508s]       |                                      [01;35m[K^[m[K
+[19.509s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.509s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.510s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.510s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.510s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.511s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.511s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.512s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:135:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.512s]   135 |   node->declare_parameter("angle_min"[01;35m[K)[m[K;
+[19.513s]       |                                      [01;35m[K^[m[K
+[19.513s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.513s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.514s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.514s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.515s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.527s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.528s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.528s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:140:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.529s]   140 |   node->declare_parameter("range_max"[01;35m[K)[m[K;
+[19.529s]       |                                      [01;35m[K^[m[K
+[19.530s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.530s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.531s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.531s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.531s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.532s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.532s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.534s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:144:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.534s]   144 |   node->declare_parameter("range_min"[01;35m[K)[m[K;
+[19.535s]       |                                      [01;35m[K^[m[K
+[19.535s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.535s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.536s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.536s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.537s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.537s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.537s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.538s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:149:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.538s]   149 |   node->declare_parameter("frequency"[01;35m[K)[m[K;
+[19.539s]       |                                      [01;35m[K^[m[K
+[19.539s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.539s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.540s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.540s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.541s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.541s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.541s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.542s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:154:49:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.542s]   154 |   node->declare_parameter("invalid_range_is_inf"[01;35m[K)[m[K;
+[19.543s]       |                                                 [01;35m[K^[m[K
+[19.551s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.552s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.552s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.553s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.553s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.554s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.554s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.555s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:163:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.555s]   163 |     node->declare_parameter("m1_mode"[01;35m[K)[m[K;
+[19.556s]       |                                      [01;35m[K^[m[K
+[19.556s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.556s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.557s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.557s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.558s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.558s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.558s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.559s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:167:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.559s]   167 |     node->declare_parameter("m2_mode"[01;35m[K)[m[K;
+[19.560s]       |                                      [01;35m[K^[m[K
+[19.560s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.560s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.561s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.561s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.562s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.562s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.562s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.563s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:171:38:[m[K [01;35m[Kwarning: [m[K‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&)[m[K’ is deprecated: declare_parameter() with only a name is deprecated and will be deleted in the future.\nIf you want to declare a parameter that won't change type without a default value use:\n`node->declare_parameter<ParameterT>(name)`, where e.g. ParameterT=int64_t.\n\nIf you want to declare a parameter that can dynamically change type use:\n```\nrcl_interfaces::msg::ParameterDescriptor descriptor;\ndescriptor.dynamic_typing = true;\nnode->declare_parameter(name, rclcpp::ParameterValue{}, descriptor);\n``` [[01;35m[K-Wdeprecated-declarations[m[K]
+[19.580s]   171 |     node->declare_parameter("m3_mode"[01;35m[K)[m[K;
+[19.580s]       |                                      [01;35m[K^[m[K
+[19.581s] In file included from [01m[K/opt/ros/galactic/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[19.581s]                  from [01m[K/opt/ros/galactic/include/rclcpp/executors.hpp:22[m[K,
+[19.582s]                  from [01m[K/opt/ros/galactic/include/rclcpp/rclcpp.hpp:156[m[K,
+[19.582s]                  from [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:23[m[K:
+[19.582s] [01m[K/opt/ros/galactic/include/rclcpp/node.hpp:422:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[19.583s]   422 |   [01;36m[Kdeclare_parameter[m[K(const std::string & name);
+[19.583s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[19.584s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:[m[K In lambda function:
+[19.584s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:185:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krequest_header[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.585s]   185 |     [&laser]([01;35m[Kconst std::shared_ptr<rmw_request_id_t> request_header[m[K,
+[19.585s]       |              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[19.586s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:186:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.586s]   186 |   [01;35m[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req[m[K,
+[19.586s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[19.587s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:187:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresponse[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.587s]   187 |   [01;35m[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response[m[K) -> bool
+[19.588s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[19.588s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:[m[K In lambda function:
+[19.589s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:195:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krequest_header[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.589s]   195 |     [&laser]([01;35m[Kconst std::shared_ptr<rmw_request_id_t> request_header[m[K,
+[19.589s]       |              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[19.590s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:196:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.590s]   196 |   [01;35m[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req[m[K,
+[19.591s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[19.591s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:197:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresponse[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[19.608s]   197 |   [01;35m[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response[m[K) -> bool
+[19.608s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[19.609s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[19.609s] [01m[K/ws/src/myagv_ros2/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:230:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kp[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[19.610s]   230 |         const auto& [01;35m[Kp[m[K = scan.points.at(i);
+[19.610s]       |                     [01;35m[K^[m[K
+[31.755s] [ 75%] [32m[1mLinking CXX executable ydlidar_ros2_driver_node[0m
+[33.573s] [ 75%] Built target ydlidar_ros2_driver_node
+[43.435s] [100%] [32m[1mLinking CXX executable ydlidar_ros2_driver_client[0m
+[45.146s] [100%] Built target ydlidar_ros2_driver_client
+[45.197s] Invoked command in '/ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /ws/build/ydlidar_ros2_driver -- -j4 -l4
+[45.323s] Invoking command in '/ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --install /ws/build/ydlidar_ros2_driver
+[45.364s] -- Install configuration: ""
+[45.364s] -- Installing: /ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node
+[45.378s] -- Set runtime path of "/ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node" to ""
+[45.378s] -- Installing: /ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client
+[45.403s] -- Set runtime path of "/ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client" to ""
+[45.404s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch
+[45.404s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py
+[45.405s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py
+[45.405s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py
+[45.407s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params
+[45.408s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml
+[45.410s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TminiPro.yaml
+[45.410s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml
+[45.411s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml
+[45.415s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml
+[45.416s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml
+[45.419s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml
+[45.420s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml
+[45.423s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml
+[45.424s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml
+[45.424s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml
+[45.426s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup
+[45.426s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh
+[45.427s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config
+[45.431s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz
+[45.432s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver
+[45.433s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver
+[45.433s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh
+[45.441s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv
+[45.443s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh
+[45.444s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv
+[45.444s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash
+[45.445s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh
+[45.445s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh
+[45.446s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv
+[45.451s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv
+[45.452s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver
+[45.453s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake
+[45.453s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake
+[45.454s] -- Installing: /ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml
+[45.467s] Invoked command in '/ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --install /ws/build/ydlidar_ros2_driver

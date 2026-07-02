@@ -1,0 +1,4 @@
+Invoking command in '/ws/build/openslam_gmapping': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /ws/build/openslam_gmapping -- -j4 -l4
+Invoked command in '/ws/build/openslam_gmapping' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --build /ws/build/openslam_gmapping -- -j4 -l4
+Invoking command in '/ws/build/openslam_gmapping': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --install /ws/build/openslam_gmapping
+Invoked command in '/ws/build/openslam_gmapping' returned '0': CMAKE_PREFIX_PATH=/opt/ros/galactic /usr/bin/cmake --install /ws/build/openslam_gmapping

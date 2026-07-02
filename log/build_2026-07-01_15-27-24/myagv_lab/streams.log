@@ -1,0 +1,81 @@
+[3.510s] Invoking command in '/ws/src/myAGV_lab_project': PYTHONPATH=/ws/build/myagv_lab/prefix_override:/ws/install/myagv_lab/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/myagv_lab build --build-base /ws/build/myagv_lab/build install --record /ws/build/myagv_lab/install.log --single-version-externally-managed
+[4.633s] running egg_info
+[4.636s] creating ../../build/myagv_lab/myagv_lab.egg-info
+[4.637s] writing ../../build/myagv_lab/myagv_lab.egg-info/PKG-INFO
+[4.639s] writing dependency_links to ../../build/myagv_lab/myagv_lab.egg-info/dependency_links.txt
+[4.640s] writing entry points to ../../build/myagv_lab/myagv_lab.egg-info/entry_points.txt
+[4.642s] writing requirements to ../../build/myagv_lab/myagv_lab.egg-info/requires.txt
+[4.643s] writing top-level names to ../../build/myagv_lab/myagv_lab.egg-info/top_level.txt
+[4.655s] writing manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'
+[4.811s] reading manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'
+[4.815s] writing manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'
+[4.817s] running build
+[4.818s] running build_py
+[4.819s] creating /ws/build/myagv_lab/build
+[4.820s] creating /ws/build/myagv_lab/build/lib
+[4.821s] creating /ws/build/myagv_lab/build/lib/myagv_lab
+[4.822s] copying myagv_lab/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab
+[4.824s] copying myagv_lab/sim_layer.py -> /ws/build/myagv_lab/build/lib/myagv_lab
+[4.828s] creating /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery
+[4.829s] copying myagv_lab/phase3_delivery/mission_viz.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery
+[4.832s] copying myagv_lab/phase3_delivery/mission_manager.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery
+[4.834s] copying myagv_lab/phase3_delivery/cobot_interface.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery
+[4.837s] copying myagv_lab/phase3_delivery/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery
+[4.838s] creating /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav
+[4.839s] copying myagv_lab/phase2_nav/nav_node.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav
+[4.841s] copying myagv_lab/phase2_nav/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav
+[4.843s] copying myagv_lab/phase2_nav/nav_viz.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav
+[4.847s] creating /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam
+[4.848s] copying myagv_lab/phase1_slam/slam_node.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam
+[4.851s] copying myagv_lab/phase1_slam/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam
+[4.853s] creating /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner
+[4.854s] copying myagv_lab/phase3_delivery/pddl_planner/domain.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner
+[4.856s] copying myagv_lab/phase3_delivery/pddl_planner/pddl_solver.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner
+[4.858s] copying myagv_lab/phase3_delivery/pddl_planner/llm_translator.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner
+[4.860s] copying myagv_lab/phase3_delivery/pddl_planner/primitive_executor.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner
+[4.862s] copying myagv_lab/phase3_delivery/pddl_planner/__init__.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner
+[4.865s] running install
+[4.869s] running install_lib
+[4.876s] creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab
+[4.877s] creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery
+[4.878s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/mission_viz.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery
+[4.880s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/mission_manager.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery
+[4.881s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/cobot_interface.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery
+[4.883s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery
+[4.884s] creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner
+[4.885s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/domain.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner
+[4.886s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/pddl_solver.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner
+[4.888s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/llm_translator.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner
+[4.889s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/primitive_executor.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner
+[4.890s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase3_delivery/pddl_planner/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner
+[4.891s] creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav
+[4.892s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav/nav_node.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav
+[4.894s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav
+[4.896s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav/nav_viz.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav
+[4.897s] creating /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam
+[4.897s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam/slam_node.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam
+[4.899s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase1_slam/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam
+[4.900s] copying /ws/build/myagv_lab/build/lib/myagv_lab/__init__.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab
+[4.900s] copying /ws/build/myagv_lab/build/lib/myagv_lab/sim_layer.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab
+[4.903s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/mission_viz.py to mission_viz.cpython-38.pyc
+[4.924s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/mission_manager.py to mission_manager.cpython-38.pyc
+[4.930s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/cobot_interface.py to cobot_interface.cpython-38.pyc
+[4.933s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/__init__.py to __init__.cpython-38.pyc
+[4.934s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/domain.py to domain.cpython-38.pyc
+[4.935s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/pddl_solver.py to pddl_solver.cpython-38.pyc
+[4.941s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/llm_translator.py to llm_translator.cpython-38.pyc
+[4.944s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/primitive_executor.py to primitive_executor.cpython-38.pyc
+[4.955s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase3_delivery/pddl_planner/__init__.py to __init__.cpython-38.pyc
+[4.955s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav/nav_node.py to nav_node.cpython-38.pyc
+[4.964s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav/__init__.py to __init__.cpython-38.pyc
+[4.965s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav/nav_viz.py to nav_viz.cpython-38.pyc
+[4.975s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam/slam_node.py to slam_node.cpython-38.pyc
+[4.986s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase1_slam/__init__.py to __init__.cpython-38.pyc
+[4.989s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/__init__.py to __init__.cpython-38.pyc
+[4.990s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/sim_layer.py to sim_layer.cpython-38.pyc
+[4.999s] running install_data
+[5.001s] creating /ws/install/myagv_lab/share/ament_index
+[5.002s] creating /ws/install/myagv_lab/share/ament_index/resource_index
+[5.003s] creating /ws/install/myagv_lab/share/ament_index/resource_index/packages
+[5.004s] error: can't copy 'resource/myagv_lab': doesn't exist or not a regular file
+[5.103s] Invoked command in '/ws/src/myAGV_lab_project' returned '1': PYTHONPATH=/ws/build/myagv_lab/prefix_override:/ws/install/myagv_lab/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/myagv_lab build --build-base /ws/build/myagv_lab/build install --record /ws/build/myagv_lab/install.log --single-version-externally-managed

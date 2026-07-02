@@ -1,0 +1,26 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/ws/src/myagv_ros2/slam_gmapping/openslam_gmapping/include/gmapping/sensor/sensor_base/sensor.h
+string
+-
+map
+-
+
+/ws/src/myagv_ros2/slam_gmapping/openslam_gmapping/include/gmapping/sensor/sensor_base/sensorreading.h
+sensor.h
+/ws/src/myagv_ros2/slam_gmapping/openslam_gmapping/include/gmapping/sensor/sensor_base/sensor.h
+
+/ws/src/myagv_ros2/slam_gmapping/openslam_gmapping/sensor/sensor_base/sensor.cpp
+gmapping/sensor/sensor_base/sensor.h
+-
+
+/ws/src/myagv_ros2/slam_gmapping/openslam_gmapping/sensor/sensor_base/sensorreading.cpp
+gmapping/sensor/sensor_base/sensorreading.h
+-
+

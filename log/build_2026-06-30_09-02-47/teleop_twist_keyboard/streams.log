@@ -1,0 +1,32 @@
+[2.267s] Invoking command in '/ws/src/myagv_ros2/teleop_twist_keyboard': PYTHONPATH=/ws/build/teleop_twist_keyboard/prefix_override:/ws/install/teleop_twist_keyboard/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/teleop_twist_keyboard build --build-base /ws/build/teleop_twist_keyboard/build install --record /ws/build/teleop_twist_keyboard/install.log --single-version-externally-managed
+[3.092s] running egg_info
+[3.093s] creating ../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info
+[3.094s] writing ../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info/PKG-INFO
+[3.095s] writing dependency_links to ../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info/dependency_links.txt
+[3.096s] writing entry points to ../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info/entry_points.txt
+[3.097s] writing requirements to ../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info/requires.txt
+[3.097s] writing top-level names to ../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info/top_level.txt
+[3.132s] writing manifest file '../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info/SOURCES.txt'
+[3.275s] reading manifest file '../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info/SOURCES.txt'
+[3.278s] writing manifest file '../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info/SOURCES.txt'
+[3.279s] running build
+[3.280s] running build_py
+[3.281s] creating /ws/build/teleop_twist_keyboard/build
+[3.281s] creating /ws/build/teleop_twist_keyboard/build/lib
+[3.281s] copying teleop_twist_keyboard.py -> /ws/build/teleop_twist_keyboard/build/lib
+[3.318s] running install
+[3.321s] running install_lib
+[3.325s] copying /ws/build/teleop_twist_keyboard/build/lib/teleop_twist_keyboard.py -> /ws/install/teleop_twist_keyboard/lib/python3.8/site-packages
+[3.328s] byte-compiling /ws/install/teleop_twist_keyboard/lib/python3.8/site-packages/teleop_twist_keyboard.py to teleop_twist_keyboard.cpython-38.pyc
+[3.336s] running install_data
+[3.338s] creating /ws/install/teleop_twist_keyboard/share/ament_index
+[3.339s] creating /ws/install/teleop_twist_keyboard/share/ament_index/resource_index
+[3.339s] creating /ws/install/teleop_twist_keyboard/share/ament_index/resource_index/packages
+[3.340s] copying resource/teleop_twist_keyboard -> /ws/install/teleop_twist_keyboard/share/ament_index/resource_index/packages
+[3.340s] copying package.xml -> /ws/install/teleop_twist_keyboard/share/teleop_twist_keyboard
+[3.341s] running install_egg_info
+[3.347s] Copying ../../../build/teleop_twist_keyboard/teleop_twist_keyboard.egg-info to /ws/install/teleop_twist_keyboard/lib/python3.8/site-packages/teleop_twist_keyboard-2.4.0-py3.8.egg-info
+[3.351s] running install_scripts
+[3.421s] Installing teleop_twist_keyboard script to /ws/install/teleop_twist_keyboard/lib/teleop_twist_keyboard
+[3.422s] writing list of installed files to '/ws/build/teleop_twist_keyboard/install.log'
+[3.533s] Invoked command in '/ws/src/myagv_ros2/teleop_twist_keyboard' returned '0': PYTHONPATH=/ws/build/teleop_twist_keyboard/prefix_override:/ws/install/teleop_twist_keyboard/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/teleop_twist_keyboard build --build-base /ws/build/teleop_twist_keyboard/build install --record /ws/build/teleop_twist_keyboard/install.log --single-version-externally-managed

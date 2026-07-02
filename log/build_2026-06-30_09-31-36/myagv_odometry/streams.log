@@ -1,0 +1,33 @@
+[0.120s] Invoking command in '/ws/build/myagv_odometry': CMAKE_PREFIX_PATH=/ws/install/myagv_description:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/teleop_twist_keyboard:/opt/ros/galactic /usr/bin/cmake --build /ws/build/myagv_odometry -- -j4 -l4
+[1.098s] [35m[1mScanning dependencies of target myagv_odometry_node[0m
+[1.280s] [ 33%] [32mBuilding CXX object CMakeFiles/myagv_odometry_node.dir/src/myAGV.cpp.o[0m
+[34.021s] [ 66%] [32m[1mLinking CXX executable myagv_odometry_node[0m
+[37.110s] [100%] Built target myagv_odometry_node
+[37.167s] Invoked command in '/ws/build/myagv_odometry' returned '0': CMAKE_PREFIX_PATH=/ws/install/myagv_description:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/teleop_twist_keyboard:/opt/ros/galactic /usr/bin/cmake --build /ws/build/myagv_odometry -- -j4 -l4
+[37.329s] Invoking command in '/ws/build/myagv_odometry': CMAKE_PREFIX_PATH=/ws/install/myagv_description:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/teleop_twist_keyboard:/opt/ros/galactic /usr/bin/cmake --install /ws/build/myagv_odometry
+[37.384s] -- Install configuration: ""
+[37.392s] -- Installing: /ws/install/myagv_odometry/lib/myagv_odometry/myagv_odometry_node
+[37.420s] -- Set runtime path of "/ws/install/myagv_odometry/lib/myagv_odometry/myagv_odometry_node" to ""
+[37.423s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//src
+[37.427s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//src/myAGVSub.cpp
+[37.427s] -- Installing: /ws/install/myagv_odometry/share/myagv_odometry//src/myAGV.cpp
+[37.430s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//launch
+[37.431s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//launch/myagv_active.launch.py
+[37.432s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//config
+[37.435s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//config/ekf.yaml
+[37.442s] -- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/package_run_dependencies/myagv_odometry
+[37.445s] -- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/parent_prefix_path/myagv_odometry
+[37.457s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/ament_prefix_path.sh
+[37.459s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/ament_prefix_path.dsv
+[37.460s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/path.sh
+[37.461s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/path.dsv
+[37.462s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.bash
+[37.464s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.sh
+[37.466s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.zsh
+[37.468s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.dsv
+[37.469s] -- Installing: /ws/install/myagv_odometry/share/myagv_odometry/package.dsv
+[37.474s] -- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/packages/myagv_odometry
+[37.477s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/cmake/myagv_odometryConfig.cmake
+[37.477s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/cmake/myagv_odometryConfig-version.cmake
+[37.479s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/package.xml
+[37.491s] Invoked command in '/ws/build/myagv_odometry' returned '0': CMAKE_PREFIX_PATH=/ws/install/myagv_description:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/teleop_twist_keyboard:/opt/ros/galactic /usr/bin/cmake --install /ws/build/myagv_odometry

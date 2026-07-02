@@ -1,0 +1,177 @@
+[0.112s] Invoking command in '/ws/build/slam_gmapping': CMAKE_PREFIX_PATH=/ws/install/openslam_gmapping:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/ws/install/teleop_twist_keyboard:/opt/ros/galactic /usr/bin/cmake --build /ws/build/slam_gmapping -- -j4 -l4
+[0.640s] [35m[1mScanning dependencies of target slam_gmapping[0m
+[0.883s] [ 50%] [32mBuilding CXX object CMakeFiles/slam_gmapping.dir/src/slam_gmapping.cpp.o[0m
+[13.272s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:9[m[K,
+[13.272s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.272s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.273s] [01m[K/ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:[m[K In function ‘[01m[Kvoid rle(OutputIterator&, const Iterator&, const Iterator&)[m[K’:
+[13.273s] [01m[K/ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:140:2:[m[K [01;35m[Kwarning: [m[Kthis ‘[01m[Kif[m[K’ clause does not guard... [[01;35m[K-Wmisleading-indentation[m[K]
+[13.274s]   140 |  [01;35m[Kif[m[K (count>0)
+[13.275s]       |  [01;35m[K^~[m[K
+[13.276s] [01m[K/ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:142:3:[m[K [01;36m[Knote: [m[K...this statement, but the latter is misleadingly indented as if it were guarded by the ‘[01m[Kif[m[K’
+[13.276s]   142 |   [01;36m[Kout[m[K++;
+[13.276s]       |   [01;36m[K^~~[m[K
+[13.303s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:10[m[K,
+[13.304s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.304s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.304s] [01m[K/ws/install/openslam_gmapping/include/gmapping/utils/point.h:[m[K At global scope:
+[13.305s] [01m[K/ws/install/openslam_gmapping/include/gmapping/utils/point.h:205:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.305s]   205 | }[01;35m[K;[m[K //end namespace
+[13.305s]       |  [01;35m[K^[m[K
+[13.308s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_base/sensorreading.h:4[m[K,
+[13.309s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:6[m[K,
+[13.309s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12[m[K,
+[13.309s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.310s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.310s] [01m[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_base/sensor.h:21:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.311s]    21 | }[01;35m[K;[m[K //end namespace
+[13.311s]       |  [01;35m[K^[m[K
+[13.314s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:6[m[K,
+[13.315s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12[m[K,
+[13.315s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.315s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.316s] [01m[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_base/sensorreading.h:23:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.316s]    23 | }[01;35m[K;[m[K //end namespace
+[13.317s]       |  [01;35m[K^[m[K
+[13.318s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:7[m[K,
+[13.319s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12[m[K,
+[13.319s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.320s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.320s] [01m[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_odometry/odometrysensor.h:17:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.321s]    17 | }[01;35m[K;[m[K
+[13.321s]       |  [01;35m[K^[m[K
+[13.334s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:8[m[K,
+[13.334s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12[m[K,
+[13.334s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.335s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.335s] [01m[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_range/rangesensor.h:33:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.336s]    33 | }[01;35m[K;[m[K
+[13.336s]       |  [01;35m[K^[m[K
+[13.338s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:9[m[K,
+[13.339s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12[m[K,
+[13.339s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.340s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.340s] [01m[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_odometry/odometryreading.h:27:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.341s]    27 | }[01;35m[K;[m[K
+[13.341s]       |  [01;35m[K^[m[K
+[13.343s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:10[m[K,
+[13.344s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12[m[K,
+[13.344s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.344s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.345s] [01m[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_range/rangereading.h:24:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.345s]    24 | }[01;35m[K;[m[K
+[13.346s]       |  [01;35m[K^[m[K
+[13.347s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:11[m[K,
+[13.347s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12[m[K,
+[13.348s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.348s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.349s] [01m[K/ws/install/openslam_gmapping/include/gmapping/log/configuration.h:15:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.349s]    15 | }[01;35m[K;[m[K
+[13.349s]       |  [01;35m[K^[m[K
+[13.364s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12[m[K,
+[13.365s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.365s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.365s] [01m[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:27:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.366s]    27 | }[01;35m[K;[m[K
+[13.366s]       |  [01;35m[K^[m[K
+[13.378s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/grid/map.h:5[m[K,
+[13.378s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:3[m[K,
+[13.380s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5[m[K,
+[13.381s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15[m[K,
+[13.382s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.383s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.383s] [01m[K/ws/install/openslam_gmapping/include/gmapping/grid/accessstate.h:6:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.384s]     6 | }[01;35m[K;[m[K
+[13.384s]       |  [01;35m[K^[m[K
+[13.398s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/grid/map.h:6[m[K,
+[13.399s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:3[m[K,
+[13.399s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5[m[K,
+[13.400s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15[m[K,
+[13.400s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.401s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.401s] [01m[K/ws/install/openslam_gmapping/include/gmapping/grid/array2d.h:185:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.401s]   185 | }[01;35m[K;[m[K
+[13.402s]       |  [01;35m[K^[m[K
+[13.413s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:3[m[K,
+[13.414s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5[m[K,
+[13.414s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15[m[K,
+[13.415s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.416s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.417s] [01m[K/ws/install/openslam_gmapping/include/gmapping/grid/map.h:262:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.417s]   262 | }[01;35m[K;[m[K
+[13.417s]       |  [01;35m[K^[m[K
+[13.418s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/grid/harray2d.h:5[m[K,
+[13.418s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:4[m[K,
+[13.419s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5[m[K,
+[13.419s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15[m[K,
+[13.420s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.420s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.422s] [01m[K/ws/install/openslam_gmapping/include/gmapping/utils/autoptr.h:96:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.423s]    96 | }[01;35m[K;[m[K
+[13.423s]       |  [01;35m[K^[m[K
+[13.471s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:4[m[K,
+[13.472s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5[m[K,
+[13.472s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15[m[K,
+[13.473s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.473s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.473s] [01m[K/ws/install/openslam_gmapping/include/gmapping/grid/harray2d.h:197:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.474s]   197 | }[01;35m[K;[m[K
+[13.478s]       |  [01;35m[K^[m[K
+[13.480s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5[m[K,
+[13.481s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15[m[K,
+[13.482s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.483s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.483s] [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:52:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.484s]    52 | }[01;35m[K;[m[K
+[13.485s]       |  [01;35m[K^[m[K
+[13.487s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:7[m[K,
+[13.489s]                  from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15[m[K,
+[13.489s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.490s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.490s] [01m[K/ws/install/openslam_gmapping/include/gmapping/utils/stat.h:145:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.491s]   145 | }[01;35m[K;[m[K //end namespace
+[13.491s]       |  [01;35m[K^[m[K
+[13.533s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15[m[K,
+[13.534s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.534s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.535s] [01m[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:250:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.536s]   250 | }[01;35m[K;[m[K
+[13.536s]       |  [01;35m[K^[m[K
+[13.537s] In file included from [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:16[m[K,
+[13.537s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.537s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.538s] [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/motionmodel.h:17:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.539s]    17 | }[01;35m[K;[m[K
+[13.539s]       |  [01;35m[K^[m[K
+[13.613s] In file included from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45[m[K,
+[13.614s]                  from [01m[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24[m[K:
+[13.614s] [01m[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:335:2:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[13.615s]   335 | }[01;35m[K;[m[K
+[13.616s]       |  [01;35m[K^[m[K
+[53.421s] [100%] [32m[1mLinking CXX executable slam_gmapping[0m
+[56.332s] [100%] Built target slam_gmapping
+[56.387s] Invoked command in '/ws/build/slam_gmapping' returned '0': CMAKE_PREFIX_PATH=/ws/install/openslam_gmapping:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/ws/install/teleop_twist_keyboard:/opt/ros/galactic /usr/bin/cmake --build /ws/build/slam_gmapping -- -j4 -l4
+[56.536s] Invoking command in '/ws/build/slam_gmapping': CMAKE_PREFIX_PATH=/ws/install/openslam_gmapping:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/ws/install/teleop_twist_keyboard:/opt/ros/galactic /usr/bin/cmake --install /ws/build/slam_gmapping
+[56.576s] -- Install configuration: ""
+[56.578s] -- Installing: /ws/install/slam_gmapping/lib/slam_gmapping/slam_gmapping
+[56.609s] -- Set runtime path of "/ws/install/slam_gmapping/lib/slam_gmapping/slam_gmapping" to ""
+[56.610s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/launch
+[56.611s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/launch/slam_gmapping.launch.py
+[56.612s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/rviz
+[56.613s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/rviz/gmapping.rviz
+[56.614s] -- Up-to-date: /ws/install/slam_gmapping/share/ament_index/resource_index/package_run_dependencies/slam_gmapping
+[56.615s] -- Up-to-date: /ws/install/slam_gmapping/share/ament_index/resource_index/parent_prefix_path/slam_gmapping
+[56.617s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/environment/ament_prefix_path.sh
+[56.619s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/environment/ament_prefix_path.dsv
+[56.619s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/environment/path.sh
+[56.620s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/environment/path.dsv
+[56.621s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/local_setup.bash
+[56.622s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/local_setup.sh
+[56.622s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/local_setup.zsh
+[56.623s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/local_setup.dsv
+[56.624s] -- Installing: /ws/install/slam_gmapping/share/slam_gmapping/package.dsv
+[56.625s] -- Up-to-date: /ws/install/slam_gmapping/share/ament_index/resource_index/packages/slam_gmapping
+[56.625s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/cmake/slam_gmappingConfig.cmake
+[56.626s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/cmake/slam_gmappingConfig-version.cmake
+[56.626s] -- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/package.xml
+[56.633s] Invoked command in '/ws/build/slam_gmapping' returned '0': CMAKE_PREFIX_PATH=/ws/install/openslam_gmapping:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/ws/install/teleop_twist_keyboard:/opt/ros/galactic /usr/bin/cmake --install /ws/build/slam_gmapping

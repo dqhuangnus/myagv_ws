@@ -1,0 +1,143 @@
+[0.000000] (-) TimerEvent: {}
+[0.002768] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.002951] (-) JobUnselected: {'identifier': 'cv_bridge'}
+[0.003288] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.004171] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.004870] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.005880] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.006146] (-) JobUnselected: {'identifier': 'gazebo_dev'}
+[0.006327] (-) JobUnselected: {'identifier': 'gazebo_msgs'}
+[0.006420] (-) JobUnselected: {'identifier': 'gazebo_plugins'}
+[0.006509] (-) JobUnselected: {'identifier': 'gazebo_ros'}
+[0.006590] (-) JobUnselected: {'identifier': 'gazebo_ros_pkgs'}
+[0.006672] (-) JobUnselected: {'identifier': 'image_geometry'}
+[0.006752] (-) JobUnselected: {'identifier': 'myagv_description'}
+[0.006863] (-) JobUnselected: {'identifier': 'myagv_navigation2'}
+[0.006954] (-) JobUnselected: {'identifier': 'myagv_odometry'}
+[0.007047] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.007169] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.009139] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.010952] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.011207] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.011374] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.011534] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.011684] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.011831] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.011977] (-) JobUnselected: {'identifier': 'nav2_gazebo_spawner'}
+[0.012105] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.012196] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.012282] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.012366] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.012449] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.012528] (-) JobUnselected: {'identifier': 'nav2_recoveries'}
+[0.012621] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.012702] (-) JobUnselected: {'identifier': 'nav2_rotation_shim_controller'}
+[0.012783] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.012865] (-) JobUnselected: {'identifier': 'nav2_simple_commander'}
+[0.015153] (-) JobUnselected: {'identifier': 'nav2_smac_planner'}
+[0.015328] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.015422] (-) JobUnselected: {'identifier': 'nav2_theta_star_planner'}
+[0.015513] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.015601] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.015774] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.015866] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.015954] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.016037] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.016117] (-) JobUnselected: {'identifier': 'opencv_tests'}
+[0.016197] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.016279] (-) JobUnselected: {'identifier': 'robot_localization'}
+[0.017921] (-) JobUnselected: {'identifier': 'slam_gmapping'}
+[0.018084] (-) JobUnselected: {'identifier': 'teleop_twist_keyboard'}
+[0.018170] (-) JobUnselected: {'identifier': 'vision_opencv'}
+[0.018250] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.018333] (-) JobUnselected: {'identifier': 'ydlidar_sdk'}
+[0.018430] (myagv_lab) JobQueued: {'identifier': 'myagv_lab', 'dependencies': OrderedDict([('cv_bridge', '/ws/install/cv_bridge'), ('nav2_common', '/ws/install/nav2_common'), ('nav_2d_msgs', '/ws/install/nav_2d_msgs'), ('dwb_msgs', '/ws/install/dwb_msgs'), ('nav2_msgs', '/ws/install/nav2_msgs'), ('nav2_voxel_grid', '/ws/install/nav2_voxel_grid'), ('nav2_util', '/ws/install/nav2_util'), ('nav2_amcl', '/ws/install/nav2_amcl'), ('nav2_behavior_tree', '/ws/install/nav2_behavior_tree'), ('nav2_lifecycle_manager', '/ws/install/nav2_lifecycle_manager'), ('nav2_map_server', '/ws/install/nav2_map_server'), ('nav_2d_utils', '/ws/install/nav_2d_utils'), ('nav2_costmap_2d', '/ws/install/nav2_costmap_2d'), ('nav2_rviz_plugins', '/ws/install/nav2_rviz_plugins'), ('costmap_queue', '/ws/install/costmap_queue'), ('nav2_core', '/ws/install/nav2_core'), ('dwb_core', '/ws/install/dwb_core'), ('nav2_bt_navigator', '/ws/install/nav2_bt_navigator'), ('nav2_controller', '/ws/install/nav2_controller'), ('nav2_navfn_planner', '/ws/install/nav2_navfn_planner'), ('nav2_planner', '/ws/install/nav2_planner'), ('nav2_recoveries', '/ws/install/nav2_recoveries'), ('nav2_regulated_pure_pursuit_controller', '/ws/install/nav2_regulated_pure_pursuit_controller'), ('nav2_smac_planner', '/ws/install/nav2_smac_planner'), ('nav2_theta_star_planner', '/ws/install/nav2_theta_star_planner'), ('nav2_waypoint_follower', '/ws/install/nav2_waypoint_follower'), ('dwb_critics', '/ws/install/dwb_critics'), ('dwb_plugins', '/ws/install/dwb_plugins'), ('nav2_rotation_shim_controller', '/ws/install/nav2_rotation_shim_controller'), ('nav2_dwb_controller', '/ws/install/nav2_dwb_controller'), ('navigation2', '/ws/install/navigation2'), ('nav2_bringup', '/ws/install/nav2_bringup')])}
+[0.019070] (myagv_lab) JobStarted: {'identifier': 'myagv_lab'}
+[0.098460] (-) TimerEvent: {}
+[0.204585] (-) TimerEvent: {}
+[0.305648] (-) TimerEvent: {}
+[0.406388] (-) TimerEvent: {}
+[0.507268] (-) TimerEvent: {}
+[0.608047] (-) TimerEvent: {}
+[0.708788] (-) TimerEvent: {}
+[0.810215] (-) TimerEvent: {}
+[0.910990] (-) TimerEvent: {}
+[1.011676] (-) TimerEvent: {}
+[1.112390] (-) TimerEvent: {}
+[1.213242] (-) TimerEvent: {}
+[1.315623] (-) TimerEvent: {}
+[1.416643] (-) TimerEvent: {}
+[1.517590] (-) TimerEvent: {}
+[1.618307] (-) TimerEvent: {}
+[1.719098] (-) TimerEvent: {}
+[1.819786] (-) TimerEvent: {}
+[1.920484] (-) TimerEvent: {}
+[2.021181] (-) TimerEvent: {}
+[2.121894] (-) TimerEvent: {}
+[2.222635] (-) TimerEvent: {}
+[2.324636] (-) TimerEvent: {}
+[2.425396] (-) TimerEvent: {}
+[2.526138] (-) TimerEvent: {}
+[2.626900] (-) TimerEvent: {}
+[2.727570] (-) TimerEvent: {}
+[2.828275] (-) TimerEvent: {}
+[2.929043] (-) TimerEvent: {}
+[3.029827] (-) TimerEvent: {}
+[3.130829] (-) TimerEvent: {}
+[3.232065] (-) TimerEvent: {}
+[3.284335] (myagv_lab) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'egg_info', '--egg-base', '../../build/myagv_lab', 'build', '--build-base', '/ws/build/myagv_lab/build', 'install', '--record', '/ws/build/myagv_lab/install.log', '--single-version-externally-managed'], 'cwd': '/ws/src/myAGV_lab_project', 'env': {'HOSTNAME': 'ubuntu', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/ws/install/openslam_gmapping/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/aarch64-linux-gnu:/opt/ros/galactic/lib', 'HOME': '/root', 'OLDPWD': '/', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/ws/install', 'ROS_DISTRO': 'galactic', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/galactic/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': 'localhost:10.0', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/tmp/.myxauth', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '2', 'AMENT_PREFIX_PATH': '/ws/install/ydlidar_ros2_driver:/ws/install/teleop_twist_keyboard:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/opt/ros/galactic', 'PWD': '/ws/build/myagv_lab', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/ws/build/myagv_lab/prefix_override:/ws/install/myagv_lab/lib/python3.8/site-packages:/ws/install/teleop_twist_keyboard/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description'}, 'shell': False}
+[3.335082] (-) TimerEvent: {}
+[3.436095] (-) TimerEvent: {}
+[3.537978] (-) TimerEvent: {}
+[3.647285] (-) TimerEvent: {}
+[3.750224] (-) TimerEvent: {}
+[3.855926] (-) TimerEvent: {}
+[3.961126] (-) TimerEvent: {}
+[4.063514] (-) TimerEvent: {}
+[4.164674] (-) TimerEvent: {}
+[4.268730] (-) TimerEvent: {}
+[4.340188] (myagv_lab) StdoutLine: {'line': b'running egg_info\n'}
+[4.344325] (myagv_lab) StdoutLine: {'line': b'writing ../../build/myagv_lab/myagv_lab.egg-info/PKG-INFO\n'}
+[4.347903] (myagv_lab) StdoutLine: {'line': b'writing dependency_links to ../../build/myagv_lab/myagv_lab.egg-info/dependency_links.txt\n'}
+[4.353591] (myagv_lab) StdoutLine: {'line': b'writing entry points to ../../build/myagv_lab/myagv_lab.egg-info/entry_points.txt\n'}
+[4.359042] (myagv_lab) StdoutLine: {'line': b'writing requirements to ../../build/myagv_lab/myagv_lab.egg-info/requires.txt\n'}
+[4.360643] (myagv_lab) StdoutLine: {'line': b'writing top-level names to ../../build/myagv_lab/myagv_lab.egg-info/top_level.txt\n'}
+[4.368797] (-) TimerEvent: {}
+[4.471247] (-) TimerEvent: {}
+[4.553707] (myagv_lab) StdoutLine: {'line': b"reading manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'\n"}
+[4.567579] (myagv_lab) StdoutLine: {'line': b"writing manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'\n"}
+[4.569096] (myagv_lab) StdoutLine: {'line': b'running build\n'}
+[4.570094] (myagv_lab) StdoutLine: {'line': b'running build_py\n'}
+[4.571409] (-) TimerEvent: {}
+[4.585856] (myagv_lab) StdoutLine: {'line': b'running install\n'}
+[4.594454] (myagv_lab) StdoutLine: {'line': b'running install_lib\n'}
+[4.614274] (myagv_lab) StdoutLine: {'line': b'running install_data\n'}
+[4.621578] (myagv_lab) StdoutLine: {'line': b'copying resource/myagv_lab -> /ws/install/myagv_lab/share/ament_index/resource_index/packages\n'}
+[4.623269] (myagv_lab) StdoutLine: {'line': b'copying package.xml -> /ws/install/myagv_lab/share/myagv_lab\n'}
+[4.624818] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/share/myagv_lab/config\n'}
+[4.626261] (myagv_lab) StdoutLine: {'line': b'copying config/nav2_params.yaml -> /ws/install/myagv_lab/share/myagv_lab/config\n'}
+[4.628539] (myagv_lab) StdoutLine: {'line': b'copying config/slam_params.yaml -> /ws/install/myagv_lab/share/myagv_lab/config\n'}
+[4.630675] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/share/myagv_lab/launch\n'}
+[4.632162] (myagv_lab) StdoutLine: {'line': b'copying launch/slam_launch.py -> /ws/install/myagv_lab/share/myagv_lab/launch\n'}
+[4.634336] (myagv_lab) StdoutLine: {'line': b'copying launch/nav2_launch.py -> /ws/install/myagv_lab/share/myagv_lab/launch\n'}
+[4.639500] (myagv_lab) StdoutLine: {'line': b'copying launch/full_demo_launch.py -> /ws/install/myagv_lab/share/myagv_lab/launch\n'}
+[4.645033] (myagv_lab) StdoutLine: {'line': b'creating /ws/install/myagv_lab/share/myagv_lab/maps\n'}
+[4.646289] (myagv_lab) StdoutLine: {'line': b'copying maps/lab_map.png -> /ws/install/myagv_lab/share/myagv_lab/maps\n'}
+[4.648422] (myagv_lab) StdoutLine: {'line': b'copying maps/lab_map.pgm -> /ws/install/myagv_lab/share/myagv_lab/maps\n'}
+[4.654895] (myagv_lab) StdoutLine: {'line': b'copying maps/lab_map.yaml -> /ws/install/myagv_lab/share/myagv_lab/maps\n'}
+[4.657062] (myagv_lab) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.671612] (-) TimerEvent: {}
+[4.673895] (myagv_lab) StdoutLine: {'line': b'Copying ../../build/myagv_lab/myagv_lab.egg-info to /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab-1.0.0-py3.8.egg-info\n'}
+[4.680670] (myagv_lab) StdoutLine: {'line': b'running install_scripts\n'}
+[4.771797] (-) TimerEvent: {}
+[4.774792] (myagv_lab) StdoutLine: {'line': b'Installing cobot_interface script to /ws/install/myagv_lab/bin\n'}
+[4.776464] (myagv_lab) StdoutLine: {'line': b'Installing mission_manager script to /ws/install/myagv_lab/bin\n'}
+[4.779067] (myagv_lab) StdoutLine: {'line': b'Installing nav_node script to /ws/install/myagv_lab/bin\n'}
+[4.780832] (myagv_lab) StdoutLine: {'line': b'Installing slam_node script to /ws/install/myagv_lab/bin\n'}
+[4.790257] (myagv_lab) StdoutLine: {'line': b"writing list of installed files to '/ws/build/myagv_lab/install.log'\n"}
+[4.872097] (-) TimerEvent: {}
+[4.928156] (myagv_lab) CommandEnded: {'returncode': 0}
+[4.973775] (-) TimerEvent: {}
+[5.073933] (myagv_lab) JobEnded: {'identifier': 'myagv_lab', 'rc': 0}
+[5.077796] (-) TimerEvent: {}
+[5.081605] (-) EventReactorShutdown: {}

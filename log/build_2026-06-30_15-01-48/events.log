@@ -1,0 +1,796 @@
+[0.000000] (-) TimerEvent: {}
+[0.001849] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.002879] (-) JobUnselected: {'identifier': 'cv_bridge'}
+[0.003659] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.005663] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.005893] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.006020] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.006166] (-) JobUnselected: {'identifier': 'gazebo_dev'}
+[0.006416] (-) JobUnselected: {'identifier': 'gazebo_msgs'}
+[0.006504] (-) JobUnselected: {'identifier': 'gazebo_plugins'}
+[0.006588] (-) JobUnselected: {'identifier': 'gazebo_ros'}
+[0.006759] (-) JobUnselected: {'identifier': 'gazebo_ros_pkgs'}
+[0.006888] (-) JobUnselected: {'identifier': 'image_geometry'}
+[0.008899] (-) JobUnselected: {'identifier': 'myagv_description'}
+[0.010487] (-) JobUnselected: {'identifier': 'myagv_navigation2'}
+[0.010680] (-) JobUnselected: {'identifier': 'myagv_odometry'}
+[0.010830] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.010976] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.011119] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.011261] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.011473] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.011607] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.011699] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.011787] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.011916] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.011999] (-) JobUnselected: {'identifier': 'nav2_gazebo_spawner'}
+[0.012228] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.012469] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.012594] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.012717] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.013022] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.013170] (-) JobUnselected: {'identifier': 'nav2_recoveries'}
+[0.013260] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.013384] (-) JobUnselected: {'identifier': 'nav2_rotation_shim_controller'}
+[0.013672] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.013850] (-) JobUnselected: {'identifier': 'nav2_simple_commander'}
+[0.013972] (-) JobUnselected: {'identifier': 'nav2_smac_planner'}
+[0.014055] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.014136] (-) JobUnselected: {'identifier': 'nav2_theta_star_planner'}
+[0.014217] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.014297] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.014482] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.014769] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.015032] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.015192] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.015306] (-) JobUnselected: {'identifier': 'opencv_tests'}
+[0.015398] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.015607] (-) JobUnselected: {'identifier': 'robot_localization'}
+[0.015746] (-) JobUnselected: {'identifier': 'teleop_twist_keyboard'}
+[0.015833] (-) JobUnselected: {'identifier': 'vision_opencv'}
+[0.015956] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.016040] (-) JobUnselected: {'identifier': 'ydlidar_sdk'}
+[0.016132] (slam_gmapping) JobQueued: {'identifier': 'slam_gmapping', 'dependencies': OrderedDict([('openslam_gmapping', '/ws/install/openslam_gmapping')])}
+[0.016438] (slam_gmapping) JobStarted: {'identifier': 'slam_gmapping'}
+[0.098732] (-) TimerEvent: {}
+[0.114568] (slam_gmapping) JobProgress: {'identifier': 'slam_gmapping', 'progress': 'cmake'}
+[0.120052] (slam_gmapping) JobProgress: {'identifier': 'slam_gmapping', 'progress': 'build'}
+[0.122948] (slam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '--build', '/ws/build/slam_gmapping', '--', '-j4', '-l4'], 'cwd': '/ws/build/slam_gmapping', 'env': OrderedDict([('HOSTNAME', 'ubuntu'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/ws/install/openslam_gmapping/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/aarch64-linux-gnu:/opt/ros/galactic/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ws/install'), ('ROS_DISTRO', 'galactic'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/galactic/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '2'), ('AMENT_PREFIX_PATH', '/ws/install/ydlidar_ros2_driver:/ws/install/teleop_twist_keyboard:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/opt/ros/galactic'), ('PWD', '/ws/build/slam_gmapping'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/ws/install/teleop_twist_keyboard/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ws/install/openslam_gmapping:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/ws/install/teleop_twist_keyboard:/opt/ros/galactic')]), 'shell': False}
+[0.198965] (-) TimerEvent: {}
+[0.300161] (-) TimerEvent: {}
+[0.401637] (-) TimerEvent: {}
+[0.502505] (-) TimerEvent: {}
+[0.603379] (-) TimerEvent: {}
+[0.655738] (slam_gmapping) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target slam_gmapping\x1b[0m\n'}
+[0.703651] (-) TimerEvent: {}
+[0.804565] (-) TimerEvent: {}
+[0.899309] (slam_gmapping) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/slam_gmapping.dir/src/slam_gmapping.cpp.o\x1b[0m\n'}
+[0.904844] (-) TimerEvent: {}
+[1.006996] (-) TimerEvent: {}
+[1.108333] (-) TimerEvent: {}
+[1.209030] (-) TimerEvent: {}
+[1.310032] (-) TimerEvent: {}
+[1.411121] (-) TimerEvent: {}
+[1.512092] (-) TimerEvent: {}
+[1.613119] (-) TimerEvent: {}
+[1.716582] (-) TimerEvent: {}
+[1.817436] (-) TimerEvent: {}
+[1.918213] (-) TimerEvent: {}
+[2.019132] (-) TimerEvent: {}
+[2.120174] (-) TimerEvent: {}
+[2.221267] (-) TimerEvent: {}
+[2.322082] (-) TimerEvent: {}
+[2.423227] (-) TimerEvent: {}
+[2.524340] (-) TimerEvent: {}
+[2.626178] (-) TimerEvent: {}
+[2.727343] (-) TimerEvent: {}
+[2.830841] (-) TimerEvent: {}
+[2.931575] (-) TimerEvent: {}
+[3.032345] (-) TimerEvent: {}
+[3.133095] (-) TimerEvent: {}
+[3.233846] (-) TimerEvent: {}
+[3.334668] (-) TimerEvent: {}
+[3.436124] (-) TimerEvent: {}
+[3.537333] (-) TimerEvent: {}
+[3.639580] (-) TimerEvent: {}
+[3.740728] (-) TimerEvent: {}
+[3.841832] (-) TimerEvent: {}
+[3.942999] (-) TimerEvent: {}
+[4.044184] (-) TimerEvent: {}
+[4.146466] (-) TimerEvent: {}
+[4.247223] (-) TimerEvent: {}
+[4.348159] (-) TimerEvent: {}
+[4.449441] (-) TimerEvent: {}
+[4.550320] (-) TimerEvent: {}
+[4.651160] (-) TimerEvent: {}
+[4.752156] (-) TimerEvent: {}
+[4.852969] (-) TimerEvent: {}
+[4.953722] (-) TimerEvent: {}
+[5.056631] (-) TimerEvent: {}
+[5.159552] (-) TimerEvent: {}
+[5.262382] (-) TimerEvent: {}
+[5.365140] (-) TimerEvent: {}
+[5.467933] (-) TimerEvent: {}
+[5.569080] (-) TimerEvent: {}
+[5.670824] (-) TimerEvent: {}
+[5.774571] (-) TimerEvent: {}
+[5.877281] (-) TimerEvent: {}
+[5.980257] (-) TimerEvent: {}
+[6.084582] (-) TimerEvent: {}
+[6.187949] (-) TimerEvent: {}
+[6.290574] (-) TimerEvent: {}
+[6.393722] (-) TimerEvent: {}
+[6.496660] (-) TimerEvent: {}
+[6.599599] (-) TimerEvent: {}
+[6.702548] (-) TimerEvent: {}
+[6.806259] (-) TimerEvent: {}
+[6.909543] (-) TimerEvent: {}
+[7.012510] (-) TimerEvent: {}
+[7.115215] (-) TimerEvent: {}
+[7.217651] (-) TimerEvent: {}
+[7.320358] (-) TimerEvent: {}
+[7.424654] (-) TimerEvent: {}
+[7.525454] (-) TimerEvent: {}
+[7.627549] (-) TimerEvent: {}
+[7.730428] (-) TimerEvent: {}
+[7.833365] (-) TimerEvent: {}
+[7.935278] (-) TimerEvent: {}
+[8.039548] (-) TimerEvent: {}
+[8.140322] (-) TimerEvent: {}
+[8.241989] (-) TimerEvent: {}
+[8.343631] (-) TimerEvent: {}
+[8.445301] (-) TimerEvent: {}
+[8.546594] (-) TimerEvent: {}
+[8.648194] (-) TimerEvent: {}
+[8.750251] (-) TimerEvent: {}
+[8.851835] (-) TimerEvent: {}
+[8.952994] (-) TimerEvent: {}
+[9.054123] (-) TimerEvent: {}
+[9.155328] (-) TimerEvent: {}
+[9.256510] (-) TimerEvent: {}
+[9.357707] (-) TimerEvent: {}
+[9.458771] (-) TimerEvent: {}
+[9.559959] (-) TimerEvent: {}
+[9.660740] (-) TimerEvent: {}
+[9.761804] (-) TimerEvent: {}
+[9.862518] (-) TimerEvent: {}
+[9.963649] (-) TimerEvent: {}
+[10.064515] (-) TimerEvent: {}
+[10.165232] (-) TimerEvent: {}
+[10.266129] (-) TimerEvent: {}
+[10.366860] (-) TimerEvent: {}
+[10.467823] (-) TimerEvent: {}
+[10.568540] (-) TimerEvent: {}
+[10.669292] (-) TimerEvent: {}
+[10.770114] (-) TimerEvent: {}
+[10.870870] (-) TimerEvent: {}
+[10.972609] (-) TimerEvent: {}
+[11.073428] (-) TimerEvent: {}
+[11.174201] (-) TimerEvent: {}
+[11.274980] (-) TimerEvent: {}
+[11.375778] (-) TimerEvent: {}
+[11.476479] (-) TimerEvent: {}
+[11.577203] (-) TimerEvent: {}
+[11.678001] (-) TimerEvent: {}
+[11.778702] (-) TimerEvent: {}
+[11.879519] (-) TimerEvent: {}
+[11.980267] (-) TimerEvent: {}
+[12.081160] (-) TimerEvent: {}
+[12.181878] (-) TimerEvent: {}
+[12.282791] (-) TimerEvent: {}
+[12.383700] (-) TimerEvent: {}
+[12.484616] (-) TimerEvent: {}
+[12.585368] (-) TimerEvent: {}
+[12.686124] (-) TimerEvent: {}
+[12.786895] (-) TimerEvent: {}
+[12.887613] (-) TimerEvent: {}
+[12.988340] (-) TimerEvent: {}
+[13.089121] (-) TimerEvent: {}
+[13.189872] (-) TimerEvent: {}
+[13.287634] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:9\x1b[m\x1b[K,\n'}
+[13.288375] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.288724] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.289036] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid rle(OutputIterator&, const Iterator&, const Iterator&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[13.289648] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:140:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kthis \xe2\x80\x98\x1b[01m\x1b[Kif\x1b[m\x1b[K\xe2\x80\x99 clause does not guard... [\x1b[01;35m\x1b[K-Wmisleading-indentation\x1b[m\x1b[K]\n'}
+[13.290048] (-) TimerEvent: {}
+[13.290384] (slam_gmapping) StderrLine: {'line': b'  140 |  \x1b[01;35m\x1b[Kif\x1b[m\x1b[K (count>0)\n'}
+[13.290855] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^~\x1b[m\x1b[K\n'}
+[13.291953] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/particlefilter/particlefilter.h:142:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K...this statement, but the latter is misleadingly indented as if it were guarded by the \xe2\x80\x98\x1b[01m\x1b[Kif\x1b[m\x1b[K\xe2\x80\x99\n'}
+[13.292484] (slam_gmapping) StderrLine: {'line': b'  142 |   \x1b[01;36m\x1b[Kout\x1b[m\x1b[K++;\n'}
+[13.292800] (slam_gmapping) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[13.319180] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:10\x1b[m\x1b[K,\n'}
+[13.319880] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.320211] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.320515] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/utils/point.h:\x1b[m\x1b[K At global scope:\n'}
+[13.321051] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/utils/point.h:205:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.321407] (slam_gmapping) StderrLine: {'line': b'  205 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K //end namespace\n'}
+[13.321708] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.324461] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_base/sensorreading.h:4\x1b[m\x1b[K,\n'}
+[13.325004] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:6\x1b[m\x1b[K,\n'}
+[13.325407] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12\x1b[m\x1b[K,\n'}
+[13.325738] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.326288] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.326622] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_base/sensor.h:21:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.327066] (slam_gmapping) StderrLine: {'line': b'   21 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K //end namespace\n'}
+[13.327558] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.330183] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:6\x1b[m\x1b[K,\n'}
+[13.330787] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12\x1b[m\x1b[K,\n'}
+[13.331175] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.331627] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.331968] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_base/sensorreading.h:23:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.332316] (slam_gmapping) StderrLine: {'line': b'   23 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K //end namespace\n'}
+[13.332872] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.334655] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:7\x1b[m\x1b[K,\n'}
+[13.335166] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12\x1b[m\x1b[K,\n'}
+[13.335590] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.336163] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.336501] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_odometry/odometrysensor.h:17:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.336902] (slam_gmapping) StderrLine: {'line': b'   17 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.337217] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.349900] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:8\x1b[m\x1b[K,\n'}
+[13.350503] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12\x1b[m\x1b[K,\n'}
+[13.350817] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.351116] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.351716] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_range/rangesensor.h:33:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.352100] (slam_gmapping) StderrLine: {'line': b'   33 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.352398] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.354632] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:9\x1b[m\x1b[K,\n'}
+[13.355149] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12\x1b[m\x1b[K,\n'}
+[13.355575] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.356143] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.356476] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_odometry/odometryreading.h:27:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.356780] (slam_gmapping) StderrLine: {'line': b'   27 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.357139] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.359514] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:10\x1b[m\x1b[K,\n'}
+[13.360112] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12\x1b[m\x1b[K,\n'}
+[13.360421] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.360717] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.361009] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/sensor/sensor_range/rangereading.h:24:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.361534] (slam_gmapping) StderrLine: {'line': b'   24 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.361880] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.363169] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:11\x1b[m\x1b[K,\n'}
+[13.363742] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12\x1b[m\x1b[K,\n'}
+[13.364057] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.364441] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.364971] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/configuration.h:15:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.365313] (slam_gmapping) StderrLine: {'line': b'   15 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.365671] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.380073] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:12\x1b[m\x1b[K,\n'}
+[13.380741] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.381228] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.381719] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/log/sensorlog.h:27:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.382132] (slam_gmapping) StderrLine: {'line': b'   27 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.382502] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.390262] (-) TimerEvent: {}
+[13.393423] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/grid/map.h:5\x1b[m\x1b[K,\n'}
+[13.394474] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:3\x1b[m\x1b[K,\n'}
+[13.395324] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5\x1b[m\x1b[K,\n'}
+[13.396521] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[13.398015] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.398758] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.399300] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/grid/accessstate.h:6:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.399962] (slam_gmapping) StderrLine: {'line': b'    6 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.400411] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.414160] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/grid/map.h:6\x1b[m\x1b[K,\n'}
+[13.414913] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:3\x1b[m\x1b[K,\n'}
+[13.415306] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5\x1b[m\x1b[K,\n'}
+[13.415999] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[13.416405] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.416969] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.417375] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/grid/array2d.h:185:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.417741] (slam_gmapping) StderrLine: {'line': b'  185 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.418104] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.429433] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:3\x1b[m\x1b[K,\n'}
+[13.430226] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5\x1b[m\x1b[K,\n'}
+[13.430703] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[13.431095] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.431757] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.432592] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/grid/map.h:262:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.433203] (slam_gmapping) StderrLine: {'line': b'  262 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.433579] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.433943] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/grid/harray2d.h:5\x1b[m\x1b[K,\n'}
+[13.434522] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:4\x1b[m\x1b[K,\n'}
+[13.434980] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5\x1b[m\x1b[K,\n'}
+[13.435367] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[13.436219] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.436665] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.437065] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/utils/autoptr.h:96:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.438769] (slam_gmapping) StderrLine: {'line': b'   96 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.439268] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.487227] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:4\x1b[m\x1b[K,\n'}
+[13.487998] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5\x1b[m\x1b[K,\n'}
+[13.488448] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[13.488856] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.489247] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.489639] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/grid/harray2d.h:197:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.490034] (slam_gmapping) StderrLine: {'line': b'  197 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.490384] (-) TimerEvent: {}
+[13.493780] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.495290] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:5\x1b[m\x1b[K,\n'}
+[13.496930] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[13.497983] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.498659] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.499323] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/smmap.h:52:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.500228] (slam_gmapping) StderrLine: {'line': b'   52 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.500852] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.503269] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:7\x1b[m\x1b[K,\n'}
+[13.504971] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[13.505577] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.505993] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.506631] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/utils/stat.h:145:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.507012] (slam_gmapping) StderrLine: {'line': b'  145 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K //end namespace\n'}
+[13.507359] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.549053] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:15\x1b[m\x1b[K,\n'}
+[13.549745] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.550594] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.551014] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/scanmatcher/scanmatcher.h:250:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.551560] (slam_gmapping) StderrLine: {'line': b'  250 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.552411] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.552833] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:16\x1b[m\x1b[K,\n'}
+[13.553344] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.553752] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.554139] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/motionmodel.h:17:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.554520] (slam_gmapping) StderrLine: {'line': b'   17 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.555506] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.590624] (-) TimerEvent: {}
+[13.629147] (slam_gmapping) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/include/slam_gmapping/slam_gmapping.h:45\x1b[m\x1b[K,\n'}
+[13.629988] (slam_gmapping) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ws/src/myagv_ros2/slam_gmapping/slam_gmapping/src/slam_gmapping.cpp:24\x1b[m\x1b[K:\n'}
+[13.630492] (slam_gmapping) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/install/openslam_gmapping/include/gmapping/gridfastslam/gridslamprocessor.h:335:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[13.631271] (slam_gmapping) StderrLine: {'line': b'  335 | }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[13.631857] (slam_gmapping) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[13.690863] (-) TimerEvent: {}
+[13.791621] (-) TimerEvent: {}
+[13.892655] (-) TimerEvent: {}
+[13.993477] (-) TimerEvent: {}
+[14.094276] (-) TimerEvent: {}
+[14.195049] (-) TimerEvent: {}
+[14.296011] (-) TimerEvent: {}
+[14.396795] (-) TimerEvent: {}
+[14.497548] (-) TimerEvent: {}
+[14.599005] (-) TimerEvent: {}
+[14.700027] (-) TimerEvent: {}
+[14.800963] (-) TimerEvent: {}
+[14.901856] (-) TimerEvent: {}
+[15.002728] (-) TimerEvent: {}
+[15.104478] (-) TimerEvent: {}
+[15.206490] (-) TimerEvent: {}
+[15.308238] (-) TimerEvent: {}
+[15.409652] (-) TimerEvent: {}
+[15.511473] (-) TimerEvent: {}
+[15.613472] (-) TimerEvent: {}
+[15.714690] (-) TimerEvent: {}
+[15.815577] (-) TimerEvent: {}
+[15.916997] (-) TimerEvent: {}
+[16.018114] (-) TimerEvent: {}
+[16.119349] (-) TimerEvent: {}
+[16.220767] (-) TimerEvent: {}
+[16.321936] (-) TimerEvent: {}
+[16.422810] (-) TimerEvent: {}
+[16.524009] (-) TimerEvent: {}
+[16.625296] (-) TimerEvent: {}
+[16.728496] (-) TimerEvent: {}
+[16.829657] (-) TimerEvent: {}
+[16.930918] (-) TimerEvent: {}
+[17.044641] (-) TimerEvent: {}
+[17.145413] (-) TimerEvent: {}
+[17.246234] (-) TimerEvent: {}
+[17.346991] (-) TimerEvent: {}
+[17.447742] (-) TimerEvent: {}
+[17.548498] (-) TimerEvent: {}
+[17.649416] (-) TimerEvent: {}
+[17.753291] (-) TimerEvent: {}
+[17.854502] (-) TimerEvent: {}
+[17.955560] (-) TimerEvent: {}
+[18.056672] (-) TimerEvent: {}
+[18.157761] (-) TimerEvent: {}
+[18.258588] (-) TimerEvent: {}
+[18.359613] (-) TimerEvent: {}
+[18.460426] (-) TimerEvent: {}
+[18.561357] (-) TimerEvent: {}
+[18.662345] (-) TimerEvent: {}
+[18.763277] (-) TimerEvent: {}
+[18.864312] (-) TimerEvent: {}
+[18.966186] (-) TimerEvent: {}
+[19.068196] (-) TimerEvent: {}
+[19.170488] (-) TimerEvent: {}
+[19.275263] (-) TimerEvent: {}
+[19.376170] (-) TimerEvent: {}
+[19.478250] (-) TimerEvent: {}
+[19.580737] (-) TimerEvent: {}
+[19.682809] (-) TimerEvent: {}
+[19.785076] (-) TimerEvent: {}
+[19.887227] (-) TimerEvent: {}
+[19.989395] (-) TimerEvent: {}
+[20.092276] (-) TimerEvent: {}
+[20.193036] (-) TimerEvent: {}
+[20.294025] (-) TimerEvent: {}
+[20.394858] (-) TimerEvent: {}
+[20.495637] (-) TimerEvent: {}
+[20.597222] (-) TimerEvent: {}
+[20.697979] (-) TimerEvent: {}
+[20.798784] (-) TimerEvent: {}
+[20.899539] (-) TimerEvent: {}
+[21.000228] (-) TimerEvent: {}
+[21.100938] (-) TimerEvent: {}
+[21.201721] (-) TimerEvent: {}
+[21.302424] (-) TimerEvent: {}
+[21.403132] (-) TimerEvent: {}
+[21.503920] (-) TimerEvent: {}
+[21.605088] (-) TimerEvent: {}
+[21.705833] (-) TimerEvent: {}
+[21.806530] (-) TimerEvent: {}
+[21.907264] (-) TimerEvent: {}
+[22.008068] (-) TimerEvent: {}
+[22.108821] (-) TimerEvent: {}
+[22.209529] (-) TimerEvent: {}
+[22.310245] (-) TimerEvent: {}
+[22.410947] (-) TimerEvent: {}
+[22.511663] (-) TimerEvent: {}
+[22.612385] (-) TimerEvent: {}
+[22.713139] (-) TimerEvent: {}
+[22.813849] (-) TimerEvent: {}
+[22.914616] (-) TimerEvent: {}
+[23.015371] (-) TimerEvent: {}
+[23.116100] (-) TimerEvent: {}
+[23.216824] (-) TimerEvent: {}
+[23.317573] (-) TimerEvent: {}
+[23.418295] (-) TimerEvent: {}
+[23.519010] (-) TimerEvent: {}
+[23.620947] (-) TimerEvent: {}
+[23.723636] (-) TimerEvent: {}
+[23.824463] (-) TimerEvent: {}
+[23.925218] (-) TimerEvent: {}
+[24.026119] (-) TimerEvent: {}
+[24.127505] (-) TimerEvent: {}
+[24.229088] (-) TimerEvent: {}
+[24.333202] (-) TimerEvent: {}
+[24.434543] (-) TimerEvent: {}
+[24.536063] (-) TimerEvent: {}
+[24.639045] (-) TimerEvent: {}
+[24.741332] (-) TimerEvent: {}
+[24.843025] (-) TimerEvent: {}
+[24.944672] (-) TimerEvent: {}
+[25.046999] (-) TimerEvent: {}
+[25.149303] (-) TimerEvent: {}
+[25.256234] (-) TimerEvent: {}
+[25.359006] (-) TimerEvent: {}
+[25.460587] (-) TimerEvent: {}
+[25.562996] (-) TimerEvent: {}
+[25.664677] (-) TimerEvent: {}
+[25.766062] (-) TimerEvent: {}
+[25.867543] (-) TimerEvent: {}
+[25.969749] (-) TimerEvent: {}
+[26.073117] (-) TimerEvent: {}
+[26.174998] (-) TimerEvent: {}
+[26.277124] (-) TimerEvent: {}
+[26.379299] (-) TimerEvent: {}
+[26.490661] (-) TimerEvent: {}
+[26.591774] (-) TimerEvent: {}
+[26.692531] (-) TimerEvent: {}
+[26.793261] (-) TimerEvent: {}
+[26.893977] (-) TimerEvent: {}
+[26.995165] (-) TimerEvent: {}
+[27.096385] (-) TimerEvent: {}
+[27.198618] (-) TimerEvent: {}
+[27.301047] (-) TimerEvent: {}
+[27.403274] (-) TimerEvent: {}
+[27.506936] (-) TimerEvent: {}
+[27.609265] (-) TimerEvent: {}
+[27.711685] (-) TimerEvent: {}
+[27.813540] (-) TimerEvent: {}
+[27.915540] (-) TimerEvent: {}
+[28.017797] (-) TimerEvent: {}
+[28.120643] (-) TimerEvent: {}
+[28.223041] (-) TimerEvent: {}
+[28.325464] (-) TimerEvent: {}
+[28.427738] (-) TimerEvent: {}
+[28.530022] (-) TimerEvent: {}
+[28.632429] (-) TimerEvent: {}
+[28.735544] (-) TimerEvent: {}
+[28.838864] (-) TimerEvent: {}
+[28.941234] (-) TimerEvent: {}
+[29.045744] (-) TimerEvent: {}
+[29.151031] (-) TimerEvent: {}
+[29.254888] (-) TimerEvent: {}
+[29.357117] (-) TimerEvent: {}
+[29.458020] (-) TimerEvent: {}
+[29.558713] (-) TimerEvent: {}
+[29.659626] (-) TimerEvent: {}
+[29.761747] (-) TimerEvent: {}
+[29.863035] (-) TimerEvent: {}
+[29.964047] (-) TimerEvent: {}
+[30.065016] (-) TimerEvent: {}
+[30.165826] (-) TimerEvent: {}
+[30.267336] (-) TimerEvent: {}
+[30.368183] (-) TimerEvent: {}
+[30.469327] (-) TimerEvent: {}
+[30.571429] (-) TimerEvent: {}
+[30.672814] (-) TimerEvent: {}
+[30.773585] (-) TimerEvent: {}
+[30.874398] (-) TimerEvent: {}
+[30.975158] (-) TimerEvent: {}
+[31.075934] (-) TimerEvent: {}
+[31.176744] (-) TimerEvent: {}
+[31.277561] (-) TimerEvent: {}
+[31.378386] (-) TimerEvent: {}
+[31.479223] (-) TimerEvent: {}
+[31.580019] (-) TimerEvent: {}
+[31.680841] (-) TimerEvent: {}
+[31.781639] (-) TimerEvent: {}
+[31.882432] (-) TimerEvent: {}
+[31.983299] (-) TimerEvent: {}
+[32.084075] (-) TimerEvent: {}
+[32.185251] (-) TimerEvent: {}
+[32.286002] (-) TimerEvent: {}
+[32.386717] (-) TimerEvent: {}
+[32.487567] (-) TimerEvent: {}
+[32.588345] (-) TimerEvent: {}
+[32.689156] (-) TimerEvent: {}
+[32.789974] (-) TimerEvent: {}
+[32.890751] (-) TimerEvent: {}
+[32.991599] (-) TimerEvent: {}
+[33.092368] (-) TimerEvent: {}
+[33.193112] (-) TimerEvent: {}
+[33.293945] (-) TimerEvent: {}
+[33.394702] (-) TimerEvent: {}
+[33.495477] (-) TimerEvent: {}
+[33.596424] (-) TimerEvent: {}
+[33.697658] (-) TimerEvent: {}
+[33.799762] (-) TimerEvent: {}
+[33.900697] (-) TimerEvent: {}
+[34.001629] (-) TimerEvent: {}
+[34.102483] (-) TimerEvent: {}
+[34.203469] (-) TimerEvent: {}
+[34.305774] (-) TimerEvent: {}
+[34.406540] (-) TimerEvent: {}
+[34.507523] (-) TimerEvent: {}
+[34.608396] (-) TimerEvent: {}
+[34.709288] (-) TimerEvent: {}
+[34.810119] (-) TimerEvent: {}
+[34.911169] (-) TimerEvent: {}
+[35.012120] (-) TimerEvent: {}
+[35.112980] (-) TimerEvent: {}
+[35.214718] (-) TimerEvent: {}
+[35.316641] (-) TimerEvent: {}
+[35.418516] (-) TimerEvent: {}
+[35.520463] (-) TimerEvent: {}
+[35.624581] (-) TimerEvent: {}
+[35.726365] (-) TimerEvent: {}
+[35.829251] (-) TimerEvent: {}
+[35.931088] (-) TimerEvent: {}
+[36.033000] (-) TimerEvent: {}
+[36.140929] (-) TimerEvent: {}
+[36.241961] (-) TimerEvent: {}
+[36.350116] (-) TimerEvent: {}
+[36.452656] (-) TimerEvent: {}
+[36.554434] (-) TimerEvent: {}
+[36.658183] (-) TimerEvent: {}
+[36.759002] (-) TimerEvent: {}
+[36.859745] (-) TimerEvent: {}
+[36.960823] (-) TimerEvent: {}
+[37.061594] (-) TimerEvent: {}
+[37.162538] (-) TimerEvent: {}
+[37.264386] (-) TimerEvent: {}
+[37.368840] (-) TimerEvent: {}
+[37.470556] (-) TimerEvent: {}
+[37.574009] (-) TimerEvent: {}
+[37.675822] (-) TimerEvent: {}
+[37.778260] (-) TimerEvent: {}
+[37.880948] (-) TimerEvent: {}
+[37.983249] (-) TimerEvent: {}
+[38.085661] (-) TimerEvent: {}
+[38.187577] (-) TimerEvent: {}
+[38.289468] (-) TimerEvent: {}
+[38.393120] (-) TimerEvent: {}
+[38.495870] (-) TimerEvent: {}
+[38.596849] (-) TimerEvent: {}
+[38.699607] (-) TimerEvent: {}
+[38.802130] (-) TimerEvent: {}
+[38.905678] (-) TimerEvent: {}
+[39.009178] (-) TimerEvent: {}
+[39.111111] (-) TimerEvent: {}
+[39.213079] (-) TimerEvent: {}
+[39.315010] (-) TimerEvent: {}
+[39.416009] (-) TimerEvent: {}
+[39.516863] (-) TimerEvent: {}
+[39.617631] (-) TimerEvent: {}
+[39.719701] (-) TimerEvent: {}
+[39.820459] (-) TimerEvent: {}
+[39.921231] (-) TimerEvent: {}
+[40.021953] (-) TimerEvent: {}
+[40.122826] (-) TimerEvent: {}
+[40.223567] (-) TimerEvent: {}
+[40.349366] (-) TimerEvent: {}
+[40.450085] (-) TimerEvent: {}
+[40.550801] (-) TimerEvent: {}
+[40.651620] (-) TimerEvent: {}
+[40.754641] (-) TimerEvent: {}
+[40.857665] (-) TimerEvent: {}
+[40.960683] (-) TimerEvent: {}
+[41.063587] (-) TimerEvent: {}
+[41.165302] (-) TimerEvent: {}
+[41.268217] (-) TimerEvent: {}
+[41.372809] (-) TimerEvent: {}
+[41.476879] (-) TimerEvent: {}
+[41.579780] (-) TimerEvent: {}
+[41.682939] (-) TimerEvent: {}
+[41.784652] (-) TimerEvent: {}
+[41.887831] (-) TimerEvent: {}
+[41.990773] (-) TimerEvent: {}
+[42.093829] (-) TimerEvent: {}
+[42.197574] (-) TimerEvent: {}
+[42.300731] (-) TimerEvent: {}
+[42.414792] (-) TimerEvent: {}
+[42.520035] (-) TimerEvent: {}
+[42.621211] (-) TimerEvent: {}
+[42.722310] (-) TimerEvent: {}
+[42.823509] (-) TimerEvent: {}
+[42.925478] (-) TimerEvent: {}
+[43.026385] (-) TimerEvent: {}
+[43.128078] (-) TimerEvent: {}
+[43.228778] (-) TimerEvent: {}
+[43.329515] (-) TimerEvent: {}
+[43.430290] (-) TimerEvent: {}
+[43.531023] (-) TimerEvent: {}
+[43.631818] (-) TimerEvent: {}
+[43.732615] (-) TimerEvent: {}
+[43.833386] (-) TimerEvent: {}
+[43.934159] (-) TimerEvent: {}
+[44.034989] (-) TimerEvent: {}
+[44.135767] (-) TimerEvent: {}
+[44.236612] (-) TimerEvent: {}
+[44.337372] (-) TimerEvent: {}
+[44.438427] (-) TimerEvent: {}
+[44.539178] (-) TimerEvent: {}
+[44.639954] (-) TimerEvent: {}
+[44.740835] (-) TimerEvent: {}
+[44.841665] (-) TimerEvent: {}
+[44.942492] (-) TimerEvent: {}
+[45.043259] (-) TimerEvent: {}
+[45.144073] (-) TimerEvent: {}
+[45.244865] (-) TimerEvent: {}
+[45.345676] (-) TimerEvent: {}
+[45.446476] (-) TimerEvent: {}
+[45.547243] (-) TimerEvent: {}
+[45.648010] (-) TimerEvent: {}
+[45.748763] (-) TimerEvent: {}
+[45.849624] (-) TimerEvent: {}
+[45.950496] (-) TimerEvent: {}
+[46.052339] (-) TimerEvent: {}
+[46.154828] (-) TimerEvent: {}
+[46.257188] (-) TimerEvent: {}
+[46.358081] (-) TimerEvent: {}
+[46.459883] (-) TimerEvent: {}
+[46.560817] (-) TimerEvent: {}
+[46.662324] (-) TimerEvent: {}
+[46.763817] (-) TimerEvent: {}
+[46.866789] (-) TimerEvent: {}
+[46.968766] (-) TimerEvent: {}
+[47.070838] (-) TimerEvent: {}
+[47.173240] (-) TimerEvent: {}
+[47.275223] (-) TimerEvent: {}
+[47.376485] (-) TimerEvent: {}
+[47.480050] (-) TimerEvent: {}
+[47.582344] (-) TimerEvent: {}
+[47.683791] (-) TimerEvent: {}
+[47.785325] (-) TimerEvent: {}
+[47.887152] (-) TimerEvent: {}
+[47.988858] (-) TimerEvent: {}
+[48.090454] (-) TimerEvent: {}
+[48.192045] (-) TimerEvent: {}
+[48.293848] (-) TimerEvent: {}
+[48.395778] (-) TimerEvent: {}
+[48.497268] (-) TimerEvent: {}
+[48.599226] (-) TimerEvent: {}
+[48.700728] (-) TimerEvent: {}
+[48.801877] (-) TimerEvent: {}
+[48.902645] (-) TimerEvent: {}
+[49.003683] (-) TimerEvent: {}
+[49.104613] (-) TimerEvent: {}
+[49.205473] (-) TimerEvent: {}
+[49.306228] (-) TimerEvent: {}
+[49.407006] (-) TimerEvent: {}
+[49.507713] (-) TimerEvent: {}
+[49.608388] (-) TimerEvent: {}
+[49.710303] (-) TimerEvent: {}
+[49.811994] (-) TimerEvent: {}
+[49.913869] (-) TimerEvent: {}
+[50.016535] (-) TimerEvent: {}
+[50.119536] (-) TimerEvent: {}
+[50.222592] (-) TimerEvent: {}
+[50.325612] (-) TimerEvent: {}
+[50.428646] (-) TimerEvent: {}
+[50.531580] (-) TimerEvent: {}
+[50.634693] (-) TimerEvent: {}
+[50.738359] (-) TimerEvent: {}
+[50.841377] (-) TimerEvent: {}
+[50.944494] (-) TimerEvent: {}
+[51.045801] (-) TimerEvent: {}
+[51.148913] (-) TimerEvent: {}
+[51.250933] (-) TimerEvent: {}
+[51.353858] (-) TimerEvent: {}
+[51.456948] (-) TimerEvent: {}
+[51.559904] (-) TimerEvent: {}
+[51.661948] (-) TimerEvent: {}
+[51.764806] (-) TimerEvent: {}
+[51.866743] (-) TimerEvent: {}
+[51.969661] (-) TimerEvent: {}
+[52.070414] (-) TimerEvent: {}
+[52.171462] (-) TimerEvent: {}
+[52.272261] (-) TimerEvent: {}
+[52.373041] (-) TimerEvent: {}
+[52.474426] (-) TimerEvent: {}
+[52.577482] (-) TimerEvent: {}
+[52.679532] (-) TimerEvent: {}
+[52.781155] (-) TimerEvent: {}
+[52.882824] (-) TimerEvent: {}
+[52.984431] (-) TimerEvent: {}
+[53.087124] (-) TimerEvent: {}
+[53.188168] (-) TimerEvent: {}
+[53.289084] (-) TimerEvent: {}
+[53.389799] (-) TimerEvent: {}
+[53.436649] (slam_gmapping) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable slam_gmapping\x1b[0m\n'}
+[53.490007] (-) TimerEvent: {}
+[53.590803] (-) TimerEvent: {}
+[53.691895] (-) TimerEvent: {}
+[53.792997] (-) TimerEvent: {}
+[53.894980] (-) TimerEvent: {}
+[53.996246] (-) TimerEvent: {}
+[54.097828] (-) TimerEvent: {}
+[54.198968] (-) TimerEvent: {}
+[54.300992] (-) TimerEvent: {}
+[54.402934] (-) TimerEvent: {}
+[54.505762] (-) TimerEvent: {}
+[54.608302] (-) TimerEvent: {}
+[54.710798] (-) TimerEvent: {}
+[54.812855] (-) TimerEvent: {}
+[54.914088] (-) TimerEvent: {}
+[55.016130] (-) TimerEvent: {}
+[55.116999] (-) TimerEvent: {}
+[55.221171] (-) TimerEvent: {}
+[55.322061] (-) TimerEvent: {}
+[55.423926] (-) TimerEvent: {}
+[55.524964] (-) TimerEvent: {}
+[55.625794] (-) TimerEvent: {}
+[55.726548] (-) TimerEvent: {}
+[55.827325] (-) TimerEvent: {}
+[55.928109] (-) TimerEvent: {}
+[56.028835] (-) TimerEvent: {}
+[56.129498] (-) TimerEvent: {}
+[56.230180] (-) TimerEvent: {}
+[56.330938] (-) TimerEvent: {}
+[56.347704] (slam_gmapping) StdoutLine: {'line': b'[100%] Built target slam_gmapping\n'}
+[56.400445] (slam_gmapping) CommandEnded: {'returncode': 0}
+[56.431185] (-) TimerEvent: {}
+[56.501159] (slam_gmapping) JobProgress: {'identifier': 'slam_gmapping', 'progress': 'install'}
+[56.531554] (-) TimerEvent: {}
+[56.547271] (slam_gmapping) Command: {'cmd': ['/usr/bin/cmake', '--install', '/ws/build/slam_gmapping'], 'cwd': '/ws/build/slam_gmapping', 'env': OrderedDict([('HOSTNAME', 'ubuntu'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/ws/install/openslam_gmapping/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/aarch64-linux-gnu:/opt/ros/galactic/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ws/install'), ('ROS_DISTRO', 'galactic'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/galactic/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '2'), ('AMENT_PREFIX_PATH', '/ws/install/ydlidar_ros2_driver:/ws/install/teleop_twist_keyboard:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/opt/ros/galactic'), ('PWD', '/ws/build/slam_gmapping'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/ws/install/teleop_twist_keyboard/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ws/install/openslam_gmapping:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/ws/install/teleop_twist_keyboard:/opt/ros/galactic')]), 'shell': False}
+[56.591796] (slam_gmapping) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[56.594506] (slam_gmapping) StdoutLine: {'line': b'-- Installing: /ws/install/slam_gmapping/lib/slam_gmapping/slam_gmapping\n'}
+[56.625195] (slam_gmapping) StdoutLine: {'line': b'-- Set runtime path of "/ws/install/slam_gmapping/lib/slam_gmapping/slam_gmapping" to ""\n'}
+[56.626122] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/launch\n'}
+[56.627053] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/launch/slam_gmapping.launch.py\n'}
+[56.627607] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/rviz\n'}
+[56.629393] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/rviz/gmapping.rviz\n'}
+[56.630483] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/ament_index/resource_index/package_run_dependencies/slam_gmapping\n'}
+[56.631309] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/ament_index/resource_index/parent_prefix_path/slam_gmapping\n'}
+[56.632015] (-) TimerEvent: {}
+[56.633339] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/environment/ament_prefix_path.sh\n'}
+[56.634427] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/environment/ament_prefix_path.dsv\n'}
+[56.635324] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/environment/path.sh\n'}
+[56.636015] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/environment/path.dsv\n'}
+[56.636762] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/local_setup.bash\n'}
+[56.637881] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/local_setup.sh\n'}
+[56.638407] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/local_setup.zsh\n'}
+[56.638818] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/local_setup.dsv\n'}
+[56.639867] (slam_gmapping) StdoutLine: {'line': b'-- Installing: /ws/install/slam_gmapping/share/slam_gmapping/package.dsv\n'}
+[56.640651] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/ament_index/resource_index/packages/slam_gmapping\n'}
+[56.641358] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/cmake/slam_gmappingConfig.cmake\n'}
+[56.642269] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/cmake/slam_gmappingConfig-version.cmake\n'}
+[56.642762] (slam_gmapping) StdoutLine: {'line': b'-- Up-to-date: /ws/install/slam_gmapping/share/slam_gmapping/package.xml\n'}
+[56.647328] (slam_gmapping) CommandEnded: {'returncode': 0}
+[56.732194] (-) TimerEvent: {}
+[56.833547] (-) TimerEvent: {}
+[56.905300] (slam_gmapping) JobEnded: {'identifier': 'slam_gmapping', 'rc': 0}
+[56.942935] (-) TimerEvent: {}
+[56.944283] (-) EventReactorShutdown: {}

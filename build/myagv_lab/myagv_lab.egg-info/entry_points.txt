@@ -1,0 +1,6 @@
+[console_scripts]
+cobot_interface = myagv_lab.phase3_delivery.cobot_interface:main
+mission_manager = myagv_lab.phase3_delivery.mission_manager:main
+nav_node = myagv_lab.phase2_nav.nav_node:main
+slam_node = myagv_lab.phase1_slam.slam_node:main
+

@@ -1,0 +1,4 @@
+[01m[K/ws/src/myagv_ros2/myagv_odometry/src/myAGVSub.cpp:[m[K In function ‘[01m[Kvoid sigintHandler(int)[m[K’:
+[01m[K/ws/src/myagv_ros2/myagv_odometry/src/myAGVSub.cpp:13:24:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksig[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   13 | void sigintHandler([01;35m[Kint sig[m[K)
+      |                    [01;35m[K~~~~^~~[m[K

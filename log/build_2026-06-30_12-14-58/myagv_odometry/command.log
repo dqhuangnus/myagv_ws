@@ -1,0 +1,4 @@
+Invoking command in '/ws/build/myagv_odometry': AMENT_PREFIX_PATH=/ws/install/myagv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ws/install/myagv_description:/opt/ros/galactic /usr/bin/cmake --build /ws/build/myagv_odometry -- -j4 -l4
+Invoked command in '/ws/build/myagv_odometry' returned '0': AMENT_PREFIX_PATH=/ws/install/myagv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ws/install/myagv_description:/opt/ros/galactic /usr/bin/cmake --build /ws/build/myagv_odometry -- -j4 -l4
+Invoking command in '/ws/build/myagv_odometry': AMENT_PREFIX_PATH=/ws/install/myagv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ws/install/myagv_description:/opt/ros/galactic /usr/bin/cmake --install /ws/build/myagv_odometry
+Invoked command in '/ws/build/myagv_odometry' returned '0': AMENT_PREFIX_PATH=/ws/install/myagv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ws/install/myagv_description:/opt/ros/galactic /usr/bin/cmake --install /ws/build/myagv_odometry

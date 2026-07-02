@@ -1,0 +1,34 @@
+[0.099s] Invoking command in '/ws/build/myagv_odometry': AMENT_PREFIX_PATH=/ws/install/myagv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ws/install/myagv_description:/opt/ros/galactic /usr/bin/cmake --build /ws/build/myagv_odometry -- -j4 -l4
+[0.840s] [35m[1mScanning dependencies of target myagv_odometry_node[0m
+[1.022s] [ 33%] [32mBuilding CXX object CMakeFiles/myagv_odometry_node.dir/src/myAGV.cpp.o[0m
+[1.039s] [ 66%] [32mBuilding CXX object CMakeFiles/myagv_odometry_node.dir/src/myAGVSub.cpp.o[0m
+[45.035s] [100%] [32m[1mLinking CXX executable myagv_odometry_node[0m
+[47.822s] [100%] Built target myagv_odometry_node
+[47.886s] Invoked command in '/ws/build/myagv_odometry' returned '0': AMENT_PREFIX_PATH=/ws/install/myagv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ws/install/myagv_description:/opt/ros/galactic /usr/bin/cmake --build /ws/build/myagv_odometry -- -j4 -l4
+[48.047s] Invoking command in '/ws/build/myagv_odometry': AMENT_PREFIX_PATH=/ws/install/myagv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ws/install/myagv_description:/opt/ros/galactic /usr/bin/cmake --install /ws/build/myagv_odometry
+[48.093s] -- Install configuration: ""
+[48.104s] -- Installing: /ws/install/myagv_odometry/lib/myagv_odometry/myagv_odometry_node
+[48.130s] -- Set runtime path of "/ws/install/myagv_odometry/lib/myagv_odometry/myagv_odometry_node" to ""
+[48.131s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//src
+[48.132s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//src/myAGVSub.cpp
+[48.132s] -- Installing: /ws/install/myagv_odometry/share/myagv_odometry//src/myAGV.cpp
+[48.133s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//launch
+[48.133s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//launch/myagv_active.launch.py
+[48.134s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//config
+[48.134s] -- Installing: /ws/install/myagv_odometry/share/myagv_odometry//config/ekf.yaml
+[48.137s] -- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/package_run_dependencies/myagv_odometry
+[48.138s] -- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/parent_prefix_path/myagv_odometry
+[48.144s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/ament_prefix_path.sh
+[48.145s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/ament_prefix_path.dsv
+[48.146s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/path.sh
+[48.146s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/path.dsv
+[48.146s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.bash
+[48.147s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.sh
+[48.147s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.zsh
+[48.147s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.dsv
+[48.148s] -- Installing: /ws/install/myagv_odometry/share/myagv_odometry/package.dsv
+[48.149s] -- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/packages/myagv_odometry
+[48.149s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/cmake/myagv_odometryConfig.cmake
+[48.150s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/cmake/myagv_odometryConfig-version.cmake
+[48.150s] -- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/package.xml
+[48.158s] Invoked command in '/ws/build/myagv_odometry' returned '0': AMENT_PREFIX_PATH=/ws/install/myagv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ws/install/myagv_description:/opt/ros/galactic /usr/bin/cmake --install /ws/build/myagv_odometry

@@ -1,0 +1,29 @@
+[3.926s] Invoking command in '/ws/src/myAGV_lab_project': PYTHONPATH=/ws/build/myagv_lab/prefix_override:/ws/install/myagv_lab/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/myagv_lab build --build-base /ws/build/myagv_lab/build install --record /ws/build/myagv_lab/install.log --single-version-externally-managed
+[5.200s] running egg_info
+[5.203s] writing ../../build/myagv_lab/myagv_lab.egg-info/PKG-INFO
+[5.204s] writing dependency_links to ../../build/myagv_lab/myagv_lab.egg-info/dependency_links.txt
+[5.206s] writing entry points to ../../build/myagv_lab/myagv_lab.egg-info/entry_points.txt
+[5.209s] writing requirements to ../../build/myagv_lab/myagv_lab.egg-info/requires.txt
+[5.209s] writing top-level names to ../../build/myagv_lab/myagv_lab.egg-info/top_level.txt
+[5.425s] reading manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'
+[5.432s] writing manifest file '../../build/myagv_lab/myagv_lab.egg-info/SOURCES.txt'
+[5.433s] running build
+[5.433s] running build_py
+[5.439s] copying myagv_lab/phase2_nav/nav_node.py -> /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav
+[5.444s] running install
+[5.453s] running install_lib
+[5.461s] copying /ws/build/myagv_lab/build/lib/myagv_lab/phase2_nav/nav_node.py -> /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav
+[5.465s] byte-compiling /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab/phase2_nav/nav_node.py to nav_node.cpython-38.pyc
+[5.487s] running install_data
+[5.493s] copying maps/lab_map.pgm -> /ws/install/myagv_lab/share/myagv_lab/maps
+[5.500s] copying maps/lab_map.yaml -> /ws/install/myagv_lab/share/myagv_lab/maps
+[5.501s] running install_egg_info
+[5.507s] removing '/ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab-1.0.0-py3.8.egg-info' (and everything under it)
+[5.511s] Copying ../../build/myagv_lab/myagv_lab.egg-info to /ws/install/myagv_lab/lib/python3.8/site-packages/myagv_lab-1.0.0-py3.8.egg-info
+[5.518s] running install_scripts
+[5.621s] Installing cobot_interface script to /ws/install/myagv_lab/bin
+[5.621s] Installing mission_manager script to /ws/install/myagv_lab/bin
+[5.622s] Installing nav_node script to /ws/install/myagv_lab/bin
+[5.627s] Installing slam_node script to /ws/install/myagv_lab/bin
+[5.633s] writing list of installed files to '/ws/build/myagv_lab/install.log'
+[5.783s] Invoked command in '/ws/src/myAGV_lab_project' returned '0': PYTHONPATH=/ws/build/myagv_lab/prefix_override:/ws/install/myagv_lab/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/myagv_lab build --build-base /ws/build/myagv_lab/build install --record /ws/build/myagv_lab/install.log --single-version-externally-managed

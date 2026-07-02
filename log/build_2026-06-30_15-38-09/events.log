@@ -1,0 +1,487 @@
+[0.000000] (-) TimerEvent: {}
+[0.001092] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.001324] (-) JobUnselected: {'identifier': 'cv_bridge'}
+[0.001745] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.001937] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.002128] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.002303] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.002488] (-) JobUnselected: {'identifier': 'gazebo_dev'}
+[0.006012] (-) JobUnselected: {'identifier': 'gazebo_msgs'}
+[0.006224] (-) JobUnselected: {'identifier': 'gazebo_plugins'}
+[0.006325] (-) JobUnselected: {'identifier': 'gazebo_ros'}
+[0.006590] (-) JobUnselected: {'identifier': 'gazebo_ros_pkgs'}
+[0.007180] (-) JobUnselected: {'identifier': 'image_geometry'}
+[0.007344] (-) JobUnselected: {'identifier': 'myagv_description'}
+[0.007527] (-) JobUnselected: {'identifier': 'myagv_navigation2'}
+[0.007656] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.007749] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.007840] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.007930] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.008270] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.008765] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.009390] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.012759] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.013119] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.013301] (-) JobUnselected: {'identifier': 'nav2_gazebo_spawner'}
+[0.013619] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.013774] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.015618] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.015829] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.016217] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.016390] (-) JobUnselected: {'identifier': 'nav2_recoveries'}
+[0.016514] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.021866] (-) JobUnselected: {'identifier': 'nav2_rotation_shim_controller'}
+[0.023465] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.023658] (-) JobUnselected: {'identifier': 'nav2_simple_commander'}
+[0.023785] (-) JobUnselected: {'identifier': 'nav2_smac_planner'}
+[0.024610] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.024840] (-) JobUnselected: {'identifier': 'nav2_theta_star_planner'}
+[0.024950] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.025088] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.025208] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.027235] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.027429] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.027523] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.027611] (-) JobUnselected: {'identifier': 'opencv_tests'}
+[0.027698] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.027785] (-) JobUnselected: {'identifier': 'robot_localization'}
+[0.027872] (-) JobUnselected: {'identifier': 'slam_gmapping'}
+[0.027957] (-) JobUnselected: {'identifier': 'teleop_twist_keyboard'}
+[0.028043] (-) JobUnselected: {'identifier': 'vision_opencv'}
+[0.028128] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.028212] (-) JobUnselected: {'identifier': 'ydlidar_sdk'}
+[0.028311] (myagv_odometry) JobQueued: {'identifier': 'myagv_odometry', 'dependencies': OrderedDict([('myagv_description', '/ws/install/myagv_description'), ('robot_localization', '/ws/install/robot_localization')])}
+[0.028435] (myagv_odometry) JobStarted: {'identifier': 'myagv_odometry'}
+[0.092054] (-) TimerEvent: {}
+[0.106925] (myagv_odometry) JobProgress: {'identifier': 'myagv_odometry', 'progress': 'cmake'}
+[0.112723] (myagv_odometry) JobProgress: {'identifier': 'myagv_odometry', 'progress': 'build'}
+[0.115971] (myagv_odometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/ws/build/myagv_odometry', '--', '-j4', '-l4'], 'cwd': '/ws/build/myagv_odometry', 'env': OrderedDict([('HOSTNAME', 'ubuntu'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/ws/install/openslam_gmapping/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/aarch64-linux-gnu:/opt/ros/galactic/lib'), ('HOME', '/root'), ('OLDPWD', '/ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ws/install'), ('ROS_DISTRO', 'galactic'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/galactic/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '2'), ('AMENT_PREFIX_PATH', '/ws/install/ydlidar_ros2_driver:/ws/install/teleop_twist_keyboard:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/opt/ros/galactic'), ('PWD', '/ws/build/myagv_odometry'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/ws/install/teleop_twist_keyboard/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ws/install/myagv_description:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/teleop_twist_keyboard:/opt/ros/galactic')]), 'shell': False}
+[0.192451] (-) TimerEvent: {}
+[0.293365] (-) TimerEvent: {}
+[0.394240] (-) TimerEvent: {}
+[0.402651] (myagv_odometry) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target myagv_odometry_node\x1b[0m\n'}
+[0.494431] (-) TimerEvent: {}
+[0.589743] (myagv_odometry) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/myagv_odometry_node.dir/src/myAGVSub.cpp.o\x1b[0m\n'}
+[0.594630] (-) TimerEvent: {}
+[0.695341] (-) TimerEvent: {}
+[0.796044] (-) TimerEvent: {}
+[0.896737] (-) TimerEvent: {}
+[0.997486] (-) TimerEvent: {}
+[1.098222] (-) TimerEvent: {}
+[1.199785] (-) TimerEvent: {}
+[1.300596] (-) TimerEvent: {}
+[1.401556] (-) TimerEvent: {}
+[1.502425] (-) TimerEvent: {}
+[1.603305] (-) TimerEvent: {}
+[1.704242] (-) TimerEvent: {}
+[1.805152] (-) TimerEvent: {}
+[1.906299] (-) TimerEvent: {}
+[2.007204] (-) TimerEvent: {}
+[2.108533] (-) TimerEvent: {}
+[2.209572] (-) TimerEvent: {}
+[2.310840] (-) TimerEvent: {}
+[2.411933] (-) TimerEvent: {}
+[2.513806] (-) TimerEvent: {}
+[2.614981] (-) TimerEvent: {}
+[2.717201] (-) TimerEvent: {}
+[2.818751] (-) TimerEvent: {}
+[2.920101] (-) TimerEvent: {}
+[3.021144] (-) TimerEvent: {}
+[3.122508] (-) TimerEvent: {}
+[3.223889] (-) TimerEvent: {}
+[3.324740] (-) TimerEvent: {}
+[3.425674] (-) TimerEvent: {}
+[3.526666] (-) TimerEvent: {}
+[3.627580] (-) TimerEvent: {}
+[3.728377] (-) TimerEvent: {}
+[3.829172] (-) TimerEvent: {}
+[3.930009] (-) TimerEvent: {}
+[4.030838] (-) TimerEvent: {}
+[4.131634] (-) TimerEvent: {}
+[4.232438] (-) TimerEvent: {}
+[4.333183] (-) TimerEvent: {}
+[4.433920] (-) TimerEvent: {}
+[4.534647] (-) TimerEvent: {}
+[4.635387] (-) TimerEvent: {}
+[4.736133] (-) TimerEvent: {}
+[4.836891] (-) TimerEvent: {}
+[4.937732] (-) TimerEvent: {}
+[5.038540] (-) TimerEvent: {}
+[5.139328] (-) TimerEvent: {}
+[5.240170] (-) TimerEvent: {}
+[5.341019] (-) TimerEvent: {}
+[5.441969] (-) TimerEvent: {}
+[5.542877] (-) TimerEvent: {}
+[5.643805] (-) TimerEvent: {}
+[5.744832] (-) TimerEvent: {}
+[5.845962] (-) TimerEvent: {}
+[5.946877] (-) TimerEvent: {}
+[6.047790] (-) TimerEvent: {}
+[6.157897] (-) TimerEvent: {}
+[6.259114] (-) TimerEvent: {}
+[6.359919] (-) TimerEvent: {}
+[6.460732] (-) TimerEvent: {}
+[6.561559] (-) TimerEvent: {}
+[6.662337] (-) TimerEvent: {}
+[6.763095] (-) TimerEvent: {}
+[6.863853] (-) TimerEvent: {}
+[6.964697] (-) TimerEvent: {}
+[7.065497] (-) TimerEvent: {}
+[7.166324] (-) TimerEvent: {}
+[7.267146] (-) TimerEvent: {}
+[7.367984] (-) TimerEvent: {}
+[7.468825] (-) TimerEvent: {}
+[7.569690] (-) TimerEvent: {}
+[7.670530] (-) TimerEvent: {}
+[7.772822] (-) TimerEvent: {}
+[7.874955] (-) TimerEvent: {}
+[7.976210] (-) TimerEvent: {}
+[8.077392] (-) TimerEvent: {}
+[8.178647] (-) TimerEvent: {}
+[8.279822] (-) TimerEvent: {}
+[8.381055] (-) TimerEvent: {}
+[8.482332] (-) TimerEvent: {}
+[8.583267] (-) TimerEvent: {}
+[8.686843] (-) TimerEvent: {}
+[8.790278] (-) TimerEvent: {}
+[8.893802] (-) TimerEvent: {}
+[8.997426] (-) TimerEvent: {}
+[9.101147] (-) TimerEvent: {}
+[9.201933] (-) TimerEvent: {}
+[9.302755] (-) TimerEvent: {}
+[9.406392] (-) TimerEvent: {}
+[9.507193] (-) TimerEvent: {}
+[9.607998] (-) TimerEvent: {}
+[9.708801] (-) TimerEvent: {}
+[9.809626] (-) TimerEvent: {}
+[9.910387] (-) TimerEvent: {}
+[10.011156] (-) TimerEvent: {}
+[10.111995] (-) TimerEvent: {}
+[10.212833] (-) TimerEvent: {}
+[10.313779] (-) TimerEvent: {}
+[10.414606] (-) TimerEvent: {}
+[10.515920] (-) TimerEvent: {}
+[10.617230] (-) TimerEvent: {}
+[10.719848] (-) TimerEvent: {}
+[10.823397] (-) TimerEvent: {}
+[10.927055] (-) TimerEvent: {}
+[11.030866] (-) TimerEvent: {}
+[11.135542] (-) TimerEvent: {}
+[11.236329] (-) TimerEvent: {}
+[11.337191] (-) TimerEvent: {}
+[11.438101] (-) TimerEvent: {}
+[11.544277] (-) TimerEvent: {}
+[11.645126] (-) TimerEvent: {}
+[11.746648] (-) TimerEvent: {}
+[11.847988] (-) TimerEvent: {}
+[11.949332] (-) TimerEvent: {}
+[12.050717] (-) TimerEvent: {}
+[12.154362] (-) TimerEvent: {}
+[12.257980] (-) TimerEvent: {}
+[12.361866] (-) TimerEvent: {}
+[12.465378] (-) TimerEvent: {}
+[12.566256] (-) TimerEvent: {}
+[12.667052] (-) TimerEvent: {}
+[12.767850] (-) TimerEvent: {}
+[12.868620] (-) TimerEvent: {}
+[12.969399] (-) TimerEvent: {}
+[13.070197] (-) TimerEvent: {}
+[13.171029] (-) TimerEvent: {}
+[13.271791] (-) TimerEvent: {}
+[13.372617] (-) TimerEvent: {}
+[13.473520] (-) TimerEvent: {}
+[13.574359] (-) TimerEvent: {}
+[13.675186] (-) TimerEvent: {}
+[13.777498] (-) TimerEvent: {}
+[13.880829] (-) TimerEvent: {}
+[13.982195] (-) TimerEvent: {}
+[14.083513] (-) TimerEvent: {}
+[14.186949] (-) TimerEvent: {}
+[14.290528] (-) TimerEvent: {}
+[14.355605] (myagv_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/src/myagv_ros2/myagv_odometry/src/myAGVSub.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid sigintHandler(int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[14.356372] (myagv_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/ws/src/myagv_ros2/myagv_odometry/src/myAGVSub.cpp:13:24:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksig\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[14.356840] (myagv_odometry) StderrLine: {'line': b'   13 | void sigintHandler(\x1b[01;35m\x1b[Kint sig\x1b[m\x1b[K)\n'}
+[14.357253] (myagv_odometry) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K~~~~^~~\x1b[m\x1b[K\n'}
+[14.390722] (-) TimerEvent: {}
+[14.494296] (-) TimerEvent: {}
+[14.597831] (-) TimerEvent: {}
+[14.701253] (-) TimerEvent: {}
+[14.804743] (-) TimerEvent: {}
+[14.918585] (-) TimerEvent: {}
+[15.020677] (-) TimerEvent: {}
+[15.123854] (-) TimerEvent: {}
+[15.227779] (-) TimerEvent: {}
+[15.328562] (-) TimerEvent: {}
+[15.429359] (-) TimerEvent: {}
+[15.530350] (-) TimerEvent: {}
+[15.631142] (-) TimerEvent: {}
+[15.731915] (-) TimerEvent: {}
+[15.832709] (-) TimerEvent: {}
+[15.933574] (-) TimerEvent: {}
+[16.035273] (-) TimerEvent: {}
+[16.136059] (-) TimerEvent: {}
+[16.236908] (-) TimerEvent: {}
+[16.337815] (-) TimerEvent: {}
+[16.438650] (-) TimerEvent: {}
+[16.539586] (-) TimerEvent: {}
+[16.640676] (-) TimerEvent: {}
+[16.741834] (-) TimerEvent: {}
+[16.843394] (-) TimerEvent: {}
+[16.945032] (-) TimerEvent: {}
+[17.046882] (-) TimerEvent: {}
+[17.148464] (-) TimerEvent: {}
+[17.249721] (-) TimerEvent: {}
+[17.350499] (-) TimerEvent: {}
+[17.451341] (-) TimerEvent: {}
+[17.552198] (-) TimerEvent: {}
+[17.653042] (-) TimerEvent: {}
+[17.753944] (-) TimerEvent: {}
+[17.855229] (-) TimerEvent: {}
+[17.956465] (-) TimerEvent: {}
+[18.057969] (-) TimerEvent: {}
+[18.160026] (-) TimerEvent: {}
+[18.262012] (-) TimerEvent: {}
+[18.364116] (-) TimerEvent: {}
+[18.466494] (-) TimerEvent: {}
+[18.567275] (-) TimerEvent: {}
+[18.668060] (-) TimerEvent: {}
+[18.770665] (-) TimerEvent: {}
+[18.871504] (-) TimerEvent: {}
+[18.972327] (-) TimerEvent: {}
+[19.073663] (-) TimerEvent: {}
+[19.174417] (-) TimerEvent: {}
+[19.275224] (-) TimerEvent: {}
+[19.376020] (-) TimerEvent: {}
+[19.476820] (-) TimerEvent: {}
+[19.577615] (-) TimerEvent: {}
+[19.678389] (-) TimerEvent: {}
+[19.779180] (-) TimerEvent: {}
+[19.879945] (-) TimerEvent: {}
+[19.980707] (-) TimerEvent: {}
+[20.082153] (-) TimerEvent: {}
+[20.183225] (-) TimerEvent: {}
+[20.284585] (-) TimerEvent: {}
+[20.385626] (-) TimerEvent: {}
+[20.486996] (-) TimerEvent: {}
+[20.589857] (-) TimerEvent: {}
+[20.691713] (-) TimerEvent: {}
+[20.794563] (-) TimerEvent: {}
+[20.897509] (-) TimerEvent: {}
+[21.000379] (-) TimerEvent: {}
+[21.103346] (-) TimerEvent: {}
+[21.207065] (-) TimerEvent: {}
+[21.309984] (-) TimerEvent: {}
+[21.410760] (-) TimerEvent: {}
+[21.511545] (-) TimerEvent: {}
+[21.612327] (-) TimerEvent: {}
+[21.713141] (-) TimerEvent: {}
+[21.814080] (-) TimerEvent: {}
+[21.915447] (-) TimerEvent: {}
+[22.016890] (-) TimerEvent: {}
+[22.120087] (-) TimerEvent: {}
+[22.221010] (-) TimerEvent: {}
+[22.321953] (-) TimerEvent: {}
+[22.423877] (-) TimerEvent: {}
+[22.526077] (-) TimerEvent: {}
+[22.629060] (-) TimerEvent: {}
+[22.732418] (-) TimerEvent: {}
+[22.835640] (-) TimerEvent: {}
+[22.939038] (-) TimerEvent: {}
+[23.042333] (-) TimerEvent: {}
+[23.145613] (-) TimerEvent: {}
+[23.248899] (-) TimerEvent: {}
+[23.352258] (-) TimerEvent: {}
+[23.453037] (-) TimerEvent: {}
+[23.553894] (-) TimerEvent: {}
+[23.654984] (-) TimerEvent: {}
+[23.755846] (-) TimerEvent: {}
+[23.856701] (-) TimerEvent: {}
+[23.957620] (-) TimerEvent: {}
+[24.058434] (-) TimerEvent: {}
+[24.159824] (-) TimerEvent: {}
+[24.261235] (-) TimerEvent: {}
+[24.365329] (-) TimerEvent: {}
+[24.468156] (-) TimerEvent: {}
+[24.571166] (-) TimerEvent: {}
+[24.673244] (-) TimerEvent: {}
+[24.775246] (-) TimerEvent: {}
+[24.876033] (-) TimerEvent: {}
+[24.976881] (-) TimerEvent: {}
+[25.077991] (-) TimerEvent: {}
+[25.178793] (-) TimerEvent: {}
+[25.279590] (-) TimerEvent: {}
+[25.380381] (-) TimerEvent: {}
+[25.481176] (-) TimerEvent: {}
+[25.581972] (-) TimerEvent: {}
+[25.682815] (-) TimerEvent: {}
+[25.783635] (-) TimerEvent: {}
+[25.884483] (-) TimerEvent: {}
+[25.985318] (-) TimerEvent: {}
+[26.086251] (-) TimerEvent: {}
+[26.188259] (-) TimerEvent: {}
+[26.289132] (-) TimerEvent: {}
+[26.390054] (-) TimerEvent: {}
+[26.490890] (-) TimerEvent: {}
+[26.591724] (-) TimerEvent: {}
+[26.693597] (-) TimerEvent: {}
+[26.794455] (-) TimerEvent: {}
+[26.895296] (-) TimerEvent: {}
+[26.996103] (-) TimerEvent: {}
+[27.096929] (-) TimerEvent: {}
+[27.198911] (-) TimerEvent: {}
+[27.299752] (-) TimerEvent: {}
+[27.400583] (-) TimerEvent: {}
+[27.501422] (-) TimerEvent: {}
+[27.602271] (-) TimerEvent: {}
+[27.703000] (-) TimerEvent: {}
+[27.803751] (-) TimerEvent: {}
+[27.904616] (-) TimerEvent: {}
+[28.009933] (-) TimerEvent: {}
+[28.112393] (-) TimerEvent: {}
+[28.215936] (-) TimerEvent: {}
+[28.317751] (-) TimerEvent: {}
+[28.419461] (-) TimerEvent: {}
+[28.520557] (-) TimerEvent: {}
+[28.621798] (-) TimerEvent: {}
+[28.722918] (-) TimerEvent: {}
+[28.824106] (-) TimerEvent: {}
+[28.925207] (-) TimerEvent: {}
+[29.026463] (-) TimerEvent: {}
+[29.127605] (-) TimerEvent: {}
+[29.228835] (-) TimerEvent: {}
+[29.329911] (-) TimerEvent: {}
+[29.430839] (-) TimerEvent: {}
+[29.531580] (-) TimerEvent: {}
+[29.632298] (-) TimerEvent: {}
+[29.733039] (-) TimerEvent: {}
+[29.833773] (-) TimerEvent: {}
+[29.934520] (-) TimerEvent: {}
+[30.035239] (-) TimerEvent: {}
+[30.135969] (-) TimerEvent: {}
+[30.236684] (-) TimerEvent: {}
+[30.337424] (-) TimerEvent: {}
+[30.438206] (-) TimerEvent: {}
+[30.538938] (-) TimerEvent: {}
+[30.639675] (-) TimerEvent: {}
+[30.740422] (-) TimerEvent: {}
+[30.841146] (-) TimerEvent: {}
+[30.941945] (-) TimerEvent: {}
+[31.042705] (-) TimerEvent: {}
+[31.143700] (-) TimerEvent: {}
+[31.244492] (-) TimerEvent: {}
+[31.345789] (-) TimerEvent: {}
+[31.447299] (-) TimerEvent: {}
+[31.548076] (-) TimerEvent: {}
+[31.648858] (-) TimerEvent: {}
+[31.749664] (-) TimerEvent: {}
+[31.850455] (-) TimerEvent: {}
+[31.951248] (-) TimerEvent: {}
+[32.052381] (-) TimerEvent: {}
+[32.153173] (-) TimerEvent: {}
+[32.253995] (-) TimerEvent: {}
+[32.354763] (-) TimerEvent: {}
+[32.455533] (-) TimerEvent: {}
+[32.556294] (-) TimerEvent: {}
+[32.657081] (-) TimerEvent: {}
+[32.757956] (-) TimerEvent: {}
+[32.858776] (-) TimerEvent: {}
+[32.960152] (-) TimerEvent: {}
+[33.061637] (-) TimerEvent: {}
+[33.163055] (-) TimerEvent: {}
+[33.266598] (-) TimerEvent: {}
+[33.369935] (-) TimerEvent: {}
+[33.475132] (-) TimerEvent: {}
+[33.578488] (-) TimerEvent: {}
+[33.679266] (-) TimerEvent: {}
+[33.780062] (-) TimerEvent: {}
+[33.880909] (-) TimerEvent: {}
+[33.981834] (-) TimerEvent: {}
+[34.082629] (-) TimerEvent: {}
+[34.183384] (-) TimerEvent: {}
+[34.284236] (-) TimerEvent: {}
+[34.385120] (-) TimerEvent: {}
+[34.488940] (-) TimerEvent: {}
+[34.592439] (-) TimerEvent: {}
+[34.694996] (-) TimerEvent: {}
+[34.798224] (-) TimerEvent: {}
+[34.901553] (-) TimerEvent: {}
+[35.004718] (-) TimerEvent: {}
+[35.107939] (-) TimerEvent: {}
+[35.211179] (-) TimerEvent: {}
+[35.314438] (-) TimerEvent: {}
+[35.417622] (-) TimerEvent: {}
+[35.520790] (-) TimerEvent: {}
+[35.624119] (-) TimerEvent: {}
+[35.724937] (-) TimerEvent: {}
+[35.825788] (-) TimerEvent: {}
+[35.926703] (-) TimerEvent: {}
+[36.027482] (-) TimerEvent: {}
+[36.128305] (-) TimerEvent: {}
+[36.229342] (-) TimerEvent: {}
+[36.331119] (-) TimerEvent: {}
+[36.432565] (-) TimerEvent: {}
+[36.515003] (myagv_odometry) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable myagv_odometry_node\x1b[0m\n'}
+[36.532752] (-) TimerEvent: {}
+[36.636345] (-) TimerEvent: {}
+[36.740026] (-) TimerEvent: {}
+[36.843069] (-) TimerEvent: {}
+[36.947334] (-) TimerEvent: {}
+[37.051510] (-) TimerEvent: {}
+[37.152431] (-) TimerEvent: {}
+[37.253287] (-) TimerEvent: {}
+[37.354285] (-) TimerEvent: {}
+[37.455232] (-) TimerEvent: {}
+[37.556530] (-) TimerEvent: {}
+[37.658259] (-) TimerEvent: {}
+[37.759139] (-) TimerEvent: {}
+[37.860654] (-) TimerEvent: {}
+[37.962323] (-) TimerEvent: {}
+[38.063568] (-) TimerEvent: {}
+[38.164533] (-) TimerEvent: {}
+[38.265519] (-) TimerEvent: {}
+[38.366661] (-) TimerEvent: {}
+[38.467847] (-) TimerEvent: {}
+[38.569109] (-) TimerEvent: {}
+[38.670850] (-) TimerEvent: {}
+[38.772157] (-) TimerEvent: {}
+[38.877430] (-) TimerEvent: {}
+[38.983264] (-) TimerEvent: {}
+[39.087389] (-) TimerEvent: {}
+[39.191098] (-) TimerEvent: {}
+[39.203686] (myagv_odometry) StdoutLine: {'line': b'[100%] Built target myagv_odometry_node\n'}
+[39.247187] (myagv_odometry) CommandEnded: {'returncode': 0}
+[39.291416] (-) TimerEvent: {}
+[39.345157] (myagv_odometry) JobProgress: {'identifier': 'myagv_odometry', 'progress': 'install'}
+[39.387056] (myagv_odometry) Command: {'cmd': ['/usr/bin/cmake', '--install', '/ws/build/myagv_odometry'], 'cwd': '/ws/build/myagv_odometry', 'env': OrderedDict([('HOSTNAME', 'ubuntu'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/ws/install/openslam_gmapping/lib:/opt/ros/galactic/opt/yaml_cpp_vendor/lib:/opt/ros/galactic/opt/rviz_ogre_vendor/lib:/opt/ros/galactic/lib/aarch64-linux-gnu:/opt/ros/galactic/lib'), ('HOME', '/root'), ('OLDPWD', '/ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ws/install'), ('ROS_DISTRO', 'galactic'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/galactic/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '2'), ('AMENT_PREFIX_PATH', '/ws/install/ydlidar_ros2_driver:/ws/install/teleop_twist_keyboard:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/myagv_description:/opt/ros/galactic'), ('PWD', '/ws/build/myagv_odometry'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/ws/install/teleop_twist_keyboard/lib/python3.8/site-packages:/opt/ros/galactic/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ws/install/myagv_description:/ws/install/ydlidar_ros2_driver:/ws/install/slam_gmapping:/ws/install/openslam_gmapping:/ws/install/myagv_odometry:/ws/install/teleop_twist_keyboard:/opt/ros/galactic')]), 'shell': False}
+[39.396600] (-) TimerEvent: {}
+[39.431045] (myagv_odometry) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[39.434440] (myagv_odometry) StdoutLine: {'line': b'-- Installing: /ws/install/myagv_odometry/lib/myagv_odometry/myagv_odometry_node\n'}
+[39.460892] (myagv_odometry) StdoutLine: {'line': b'-- Set runtime path of "/ws/install/myagv_odometry/lib/myagv_odometry/myagv_odometry_node" to ""\n'}
+[39.461703] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//src\n'}
+[39.462254] (myagv_odometry) StdoutLine: {'line': b'-- Installing: /ws/install/myagv_odometry/share/myagv_odometry//src/myAGVSub.cpp\n'}
+[39.462860] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//src/myAGV.cpp\n'}
+[39.463448] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//launch\n'}
+[39.463959] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//launch/myagv_active.launch.py\n'}
+[39.464495] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//config\n'}
+[39.465004] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry//config/ekf.yaml\n'}
+[39.465628] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/package_run_dependencies/myagv_odometry\n'}
+[39.466272] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/parent_prefix_path/myagv_odometry\n'}
+[39.466888] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/ament_prefix_path.sh\n'}
+[39.467499] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/ament_prefix_path.dsv\n'}
+[39.468047] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/path.sh\n'}
+[39.468633] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/environment/path.dsv\n'}
+[39.469092] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.bash\n'}
+[39.469564] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.sh\n'}
+[39.470069] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.zsh\n'}
+[39.470603] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/local_setup.dsv\n'}
+[39.471158] (myagv_odometry) StdoutLine: {'line': b'-- Installing: /ws/install/myagv_odometry/share/myagv_odometry/package.dsv\n'}
+[39.471755] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/ament_index/resource_index/packages/myagv_odometry\n'}
+[39.472150] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/cmake/myagv_odometryConfig.cmake\n'}
+[39.472635] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/cmake/myagv_odometryConfig-version.cmake\n'}
+[39.473052] (myagv_odometry) StdoutLine: {'line': b'-- Up-to-date: /ws/install/myagv_odometry/share/myagv_odometry/package.xml\n'}
+[39.478698] (myagv_odometry) CommandEnded: {'returncode': 0}
+[39.496600] (-) TimerEvent: {}
+[39.605065] (-) TimerEvent: {}
+[39.708704] (-) TimerEvent: {}
+[39.719727] (myagv_odometry) JobEnded: {'identifier': 'myagv_odometry', 'rc': 0}
+[39.726999] (-) EventReactorShutdown: {}
